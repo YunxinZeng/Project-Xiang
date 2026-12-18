@@ -1,0 +1,55 @@
+lint
+
+> project-xiang@0.6.6 lint
+> biome lint src tools tests && prettier --check src tools tests index.html editor.html vite.config.ts capacitor.config.ts
+
+Checked 124 files in 43ms. No fixes applied.
+Checking formatting...
+All matched files use Prettier code style!
+validate
+  roads: 789,
+  facilities: 163,
+  tiles: 218,
+  osmHeight: 111,
+  levelsOnly: 8,
+  width: 0,
+  lanes: 225,
+  sidewalk: 18
+}
+test
+✔ hotplug and menu close block stale controls independently without blocking the rest of the pad (0.2997ms)
+ℹ tests 63
+ℹ suites 0
+ℹ pass 63
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 979.2752
+controls
+  speed: 6.481297062287817,
+  view: 4.063513471858326
+} { turn: 0.001165101355250988, speed: 6.108539530209878 }
+2 {
+  turn: 0.6820336563168514,
+  speed: 6.546664184868723,
+  view: 4.398488131051089
+} { turn: 0.0010409005113577153, speed: 6.156748975794148 }
+PASS
+ride
+scan, mount, save, dismount, restore, ride, fast exit blocked, stop and return passed
+walk and sprint [
+  [ 2.319999933242798, 4 ],
+  [ 5.900000095367432, 5 ],
+  [ 2.319999933242798, 3 ]
+]
+build
+dist/assets/contributions-Decfh53M.js           6.66 kB │ gzip:     3.71 kB
+dist/assets/dist-BD91r3g6.js                    7.76 kB │ gzip:     3.10 kB
+dist/assets/editor-BLn_ySpl.js                  9.64 kB │ gzip:     4.77 kB
+dist/assets/jsQR-12RQX-bA.js                  129.95 kB │ gzip:    47.48 kB
+dist/assets/GLTFLoader-Xm-9BOYR.js            305.97 kB │ gzip:    80.79 kB
+dist/assets/index-D5H2eW1W.js                 966.44 kB │ gzip:   317.75 kB
+dist/assets/rapier-BZ8nwG1N.js              4,332.81 kB │ gzip: 1,669.29 kB
+
+✓ built in 433ms

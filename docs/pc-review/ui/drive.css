@@ -1,0 +1,84 @@
+.drive iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  pointer-events: none;
+  opacity: 0;
+}
+.drive.ready iframe {
+  opacity: 1;
+}
+.drive.ready .loading {
+  display: none;
+}
+.drive .loading,
+.stopBox {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  background: #100b16ed;
+  color: var(--c);
+  font-size: 24px;
+}
+.stopBox {
+  background: #130819cd;
+  z-index: 2;
+  gap: 22px;
+}
+.stopBox .action {
+  justify-content: center;
+}
+.drive .speed {
+  bottom: 117px;
+}
+.drive .hTitle {
+  width: 540px;
+}
+.drive #ret {
+  position: absolute;
+  top: 60px;
+  right: 67px;
+  background: #0a081cdd;
+  padding: 10px 15px;
+}
+#pulseNow {
+  position: absolute;
+  bottom: 128px;
+  left: 66px;
+  border-left: 3px solid var(--r);
+  padding: 12px 20px;
+  background: #090311c9;
+  min-width: 320px;
+}
+#pulseNow b {
+  color: var(--c);
+  font:
+    18px var(--mono),
+    var(--ui);
+}
+#pulseNow span {
+  display: block;
+  margin-top: 6px;
+  font-size: 18px;
+}
+#pulseNow i {
+  display: block;
+  background: linear-gradient(90deg, var(--r), var(--y));
+  width: 0;
+  height: 4px;
+  margin-top: 8px;
+}
+.drive .hudBottom {
+  justify-content: space-between;
+}
+.drive .statusline {
+  font-size: 18px;
+}
+.drive .phone,
+.drive .peek {
+  z-index: 3;
+}

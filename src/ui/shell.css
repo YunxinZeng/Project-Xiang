@@ -1,0 +1,504 @@
+#shell {
+  position: fixed;
+  inset: 0;
+  background:
+    linear-gradient(90deg, #041018f7 0%, #061420db 25%, #09151f52 55%, transparent 82%),
+    linear-gradient(transparent 70%, #03121e75);
+  z-index: 5;
+  overflow: auto;
+  touch-action: pan-y;
+}
+#shell[hidden],
+body.overlay #ui header,
+body.overlay #ui .hud-bottom,
+body.overlay #touch,
+body.panel-open #touch {
+  display: none;
+}
+#shell .rail {
+  margin-left: max(env(safe-area-inset-left), 6.2vw);
+  width: min(395px, 87vw);
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 22px;
+  padding: 44px 0;
+}
+#shell .word {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font: italic 900 18px Arial;
+  letter-spacing: 1.6px;
+}
+#shell :is(.word b, svg, .folio, a) {
+  color: var(--mint);
+}
+#shell .folio {
+  font: 700 11px monospace;
+  letter-spacing: 2px;
+  margin-top: 3vh;
+}
+#shell h1 {
+  font:
+    900 clamp(40px, 5vw, 78px)/1.1 'Microsoft YaHei',
+    sans-serif;
+  letter-spacing: 0.05em;
+  margin: 0 0 0.8vh;
+}
+#shell button {
+  padding: 13px 19px;
+  background: #102639bd;
+  letter-spacing: 1.2px;
+  font-size: 15px;
+  text-align: left;
+}
+#shell button:hover {
+  background: #263d4c;
+}
+#play {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: bold;
+  color: #0a2529;
+  background: var(--mint) !important;
+}
+#play:hover {
+  filter: brightness(1.14);
+}
+#play b {
+  font-size: 23px;
+}
+#menuBody .choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  margin: 9px 0 20px;
+}
+#menuBody a {
+  font-size: 13px;
+  text-decoration: none;
+}
+#menuBody p,
+#meta {
+  font-size: 12px;
+  letter-spacing: 0.7px;
+  color: #c0d0d8;
+  line-height: 1.7;
+}
+#meta {
+  border-top: var(--line);
+  padding-top: 16px;
+}
+#meta i {
+  float: right;
+}
+#shell .corner {
+  position: fixed;
+  right: max(4vw, env(safe-area-inset-right));
+  top: 5vh;
+}
+#shell .settings {
+  max-height: 45vh;
+  overflow: auto;
+  background: #0b1e2bc7;
+  padding: 11px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+#shell input {
+  accent-color: var(--mint);
+  touch-action: none;
+}
+#shell .settings .row {
+  padding: 9px 0;
+}
+#message {
+  z-index: 9;
+}
+body.overlay #ui {
+  z-index: 6;
+  background: none;
+}
+body.overlay #ui section {
+  display: none;
+}
+header,
+.hud-bottom,
+#touch {
+  left: max(3%, env(safe-area-inset-left));
+  right: max(3%, env(safe-area-inset-right));
+}
+header {
+  top: max(4%, env(safe-area-inset-top));
+}
+.hud-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+#touch {
+  bottom: max(4%, env(safe-area-inset-bottom));
+}
+#joystick {
+  width: 96px;
+  height: 96px;
+  background: #0923378c;
+  border-radius: 50%;
+  position: relative;
+  border: var(--line);
+  pointer-events: auto;
+  touch-action: none;
+  display: none;
+}
+#joystick b {
+  position: absolute;
+  left: 29px;
+  top: 29px;
+  border-radius: 50%;
+  background: #94ffe591;
+  width: 36px;
+  height: 36px;
+}
+#touch {
+  align-items: flex-end;
+}
+@media (pointer: coarse), (max-width: 700px) {
+  #joystick {
+    display: block;
+  }
+  #touch > div:nth-child(2) {
+    display: none;
+  }
+  #touch button {
+    font-size: 13px;
+  }
+  #ui nav {
+    gap: 2px;
+  }
+  #ui nav button {
+    min-width: 29px;
+  }
+  #hit {
+    font-size: 11px;
+  }
+}
+@media (max-height: 600px) {
+  #shell .rail {
+    gap: 9px;
+    padding: 15px 0;
+    width: min(380px, 80vw);
+  }
+  #shell h1 {
+    font-size: 34px;
+  }
+  #shell button {
+    padding: 7px 13px;
+    font-size: 13px;
+  }
+  #shell .word svg {
+    height: 25px;
+    width: 31px;
+  }
+  #shell .folio,
+  #meta,
+  #menuBody:has(#play) p {
+    display: none;
+  }
+  #menuBody .choices {
+    margin-bottom: 8px;
+  }
+  #shell .settings {
+    max-height: 52vh;
+  }
+}
+@media (max-width: 600px) {
+  #shell {
+    background: linear-gradient(90deg, #06141efd, #0718268a);
+  }
+  #shell .corner {
+    top: 12px;
+  }
+  #shell .corner button {
+    font-size: 11px;
+    padding: 6px;
+  }
+  #shell .rail {
+    padding-top: 64px;
+  }
+  #shell .word {
+    font-size: 15px;
+  }
+  #ui nav #weather {
+    display: none;
+  }
+}
+#menuBody button[data-job] {
+  margin: 3px 0;
+  width: 100%;
+  font-size: 14px;
+}
+#menuBody {
+  line-height: 1.5;
+}
+#quest:not(:empty) {
+  position: absolute;
+  top: 14%;
+  left: 4%;
+  background: #081e2be3;
+  padding: 12px 18px;
+  color: #adffed;
+  border-left: 3px solid var(--mint);
+  font-weight: bold;
+}
+body.overlay #quest {
+  display: none;
+}
+@media (max-height: 500px) {
+  #quest:not(:empty) {
+    top: 21%;
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+}
+#curve {
+  width: 100%;
+  height: 56px;
+}
+#layers,
+#fx {
+  display: flex;
+  gap: 10px;
+  font-size: 12px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+  accent-color: var(--mint);
+}
+#origin {
+  font-size: 12px;
+  line-height: 1.55;
+  color: #abc4d7;
+}
+#metrics {
+  white-space: pre-wrap;
+}
+#touch button {
+  padding: 0;
+  white-space: nowrap;
+}
+#touch > div:last-child {
+  display: flex;
+  max-width: none;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+@media (max-width: 600px) {
+  body:not(.overlay) .brand div {
+    display: none;
+  }
+  #quest:not(:empty) {
+    top: 36%;
+  }
+  #touch button {
+    height: 41px;
+    width: 43px;
+  }
+}
+#shell .rail:has(button[data-job]) h1 {
+  font-size: clamp(29px, 4.2vw, 52px);
+  letter-spacing: 0.02em;
+}
+#shell .rail:has(button[data-job]) #menuBody p {
+  font-size: 14px;
+  color: #e6f2f4;
+}
+#shell .rail:has(button[data-job]) #meta {
+  display: none;
+}
+@media (max-height: 600px) {
+  #shell .rail:has(button[data-job]) h1 {
+    font-size: 30px;
+  }
+  #shell .rail:has(button[data-job]) #menuBody p {
+    font-size: 12px;
+  }
+}
+#panel.player-settings :is(#metrics, small, .link) {
+  display: none;
+}
+#bindings button {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin: 4px 0;
+}
+@media (pointer: coarse), (max-width: 700px) {
+  #ui #keys,
+  #ui nav [data-k='P'],
+  #ui nav [data-k='Full'] {
+    display: none;
+  }
+  body:not(.panel-open, .overlay) #ui #touch {
+    display: flex;
+    pointer-events: none;
+    align-items: flex-end;
+    bottom: max(var(--bottom), env(safe-area-inset-bottom));
+    left: max(var(--inset), env(safe-area-inset-left));
+    right: max(var(--inset), env(safe-area-inset-right));
+    opacity: var(--touchAlpha);
+  }
+  #touch #pedals {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 5px;
+  }
+  #touch #pedals button,
+  #touch #arrows button {
+    width: calc(var(--size) * clamp(43px, 8.4vh, 66px));
+    height: calc(var(--size) * clamp(43px, 8.4vh, 66px));
+    font-size: clamp(12px, 2vh, 15px);
+    border-radius: 50%;
+    background: linear-gradient(145deg, #1c303de0, #0c1721cf);
+    border: 1px solid #ebfffa77;
+    pointer-events: auto;
+    margin: 0;
+  }
+  #touch #pedals .gas {
+    background: #72f2d6;
+    color: #09232a;
+    font-weight: 800;
+    grid-column: 3;
+    grid-row: 3/5;
+    height: auto;
+    border-radius: 32px;
+  }
+  #touch button[data-held],
+  #touch #pedals button:active,
+  #touch #arrows button:active {
+    background: #01af96;
+  }
+  body[data-movement='drive'] #pedals .foot,
+  body:not([data-movement='drive']) #pedals .car {
+    display: none;
+  }
+  body[data-movement='drive'] #pedals #brake {
+    grid-column: 2;
+    width: auto;
+    border-radius: 30px;
+  }
+  body[data-movement='drive'][data-steer='0'] #joystick {
+    display: none;
+  }
+  body[data-movement='drive'][data-steer='0'] #touch #arrows {
+    display: flex;
+    gap: 12px;
+  }
+  #joystick {
+    scale: var(--size);
+    transform-origin: bottom center;
+    touch-action: none;
+  }
+  body[data-movement='drive'][data-steer='2'] #joystick {
+    border: 9px double #ccf8ed;
+    width: 118px;
+    height: 118px;
+    background: linear-gradient(90deg, transparent 47%, #cee5de 48% 52%, transparent 53%);
+  }
+  body[data-movement='drive'][data-steer='2'] #joystick b {
+    top: 32px;
+    left: 32px;
+  }
+  .lefty #touch {
+    flex-direction: row-reverse;
+  }
+  #ui .hud-bottom {
+    bottom: auto;
+    top: 13%;
+    pointer-events: none;
+  }
+  #ui .hud-bottom .left {
+    position: static;
+    width: min(23vw, 176px);
+  }
+  #ui .radar {
+    height: clamp(58px, 15vh, 115px);
+    width: 100%;
+  }
+  #ui .navline {
+    width: 100%;
+    height: 30px;
+    font-size: 11px;
+  }
+  #ui .dash {
+    scale: 0.78;
+    position: fixed;
+    bottom: 3%;
+    left: 50%;
+    transform: translateX(-50%);
+    transform-origin: left bottom;
+  }
+  #ui .dash .caption,
+  #ui #tach {
+    display: none;
+  }
+  #ui #quest:not(:empty) {
+    left: 32%;
+    top: 15%;
+    max-width: 47vw;
+    white-space: normal;
+    transform: none;
+  }
+  #ui #message {
+    top: 33%;
+    bottom: auto;
+  }
+  @media (max-height: 520px) {
+    #ui .dash {
+      scale: 0.54;
+    }
+    #ui nav button {
+      min-width: 38px;
+      height: 38px;
+    }
+    #ui .brand b {
+      display: none;
+    }
+    #ui .copy {
+      font-size: 8px;
+    }
+  }
+}
+body:not([data-movement='air']) #pedals .air,
+body[data-movement='air'] #pedals [data-k='crouch'] {
+  display: none;
+}
+#shell [data-shell='P'],
+#shell [data-shell='exitGame'] {
+  font-size: 12px;
+  min-height: 34px;
+  padding: 9px;
+  color: #adc3ca;
+  text-align: center;
+}
+#shell .choices a {
+  align-self: center;
+}
+#ui #routes .actions button,
+#ui #places button {
+  min-height: 38px;
+}
+@media (pointer: coarse) {
+  #ui nav #weather {
+    display: flex;
+  }
+  #ui nav button {
+    min-width: 40px;
+    height: 40px;
+  }
+}
+@media (max-width: 640px) {
+  #ui nav #weather {
+    display: none;
+  }
+}

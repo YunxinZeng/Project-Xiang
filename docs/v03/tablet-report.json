@@ -1,0 +1,545 @@
+{
+  "date": "2026-12-15T00:56:56.544Z",
+  "sha256": "62C83038FBDDE6FB472A7FC059DBEB08E78270624023AC44F96BC8E00C3824B3",
+  "model": "TB324ZC",
+  "release": "16",
+  "sdk": "36",
+  "soc": "SM8850",
+  "abi": "arm64-v8a",
+  "display": "Physical size: 1600x2560",
+  "density": "Physical density: 360",
+  "runs": [
+    {
+      "label": "startup",
+      "duration": 5539.5,
+      "n": 278,
+      "low": 29.850746268656717,
+      "fps": 50.19590849177546,
+      "ms": 19.92194244604316,
+      "p95": 33.400000000001455,
+      "p99": 33.5,
+      "cpuMedian": 7.700000017881393,
+      "gpuMedian": 16.842752000000008,
+      "draw": 505,
+      "tri": 2221621,
+      "bytes": 199995700,
+      "backend": "WebGPU",
+      "buffer": [
+        2067,
+        1291
+      ],
+      "quality": 1,
+      "crowd": 32,
+      "traffic": 17,
+      "damage": 0,
+      "z": -129,
+      "speed": 0,
+      "audio": "running",
+      "rms": 0.11221864453517025,
+      "page": "play"
+    },
+    {
+      "label": "touch-drive",
+      "duration": 4672.799999982119,
+      "n": 256,
+      "low": 29.94011976047774,
+      "fps": 54.81916100987171,
+      "ms": 18.241796875000006,
+      "p95": 33.39999999999782,
+      "p99": 33.400000000001455,
+      "cpuMedian": 5.4000000059604645,
+      "gpuMedian": 14.614527999999998,
+      "draw": 517,
+      "tri": 2154611,
+      "bytes": 200251812,
+      "backend": "WebGPU",
+      "buffer": [
+        2013,
+        1257
+      ],
+      "quality": 1,
+      "crowd": 32,
+      "traffic": 17,
+      "damage": 0,
+      "z": -55.7111930847168,
+      "speed": 27.351481888705113,
+      "audio": "running",
+      "rms": 0.1968415785275534,
+      "page": "play"
+    },
+    {
+      "label": "rain",
+      "duration": 5509.699999988079,
+      "n": 324,
+      "low": 29.91772625280381,
+      "fps": 58.86093196475611,
+      "ms": 16.989197530864196,
+      "p95": 16.80000000000291,
+      "p99": 33.400000000001455,
+      "cpuMedian": 6.199999988079071,
+      "gpuMedian": 14.352383999999997,
+      "draw": 435,
+      "tri": 2187081,
+      "bytes": 217522167,
+      "backend": "WebGPU",
+      "buffer": [
+        2176,
+        1359
+      ],
+      "quality": 1,
+      "crowd": 32,
+      "traffic": 17,
+      "damage": 0,
+      "z": -129,
+      "speed": 0,
+      "audio": "running",
+      "rms": 0.13085391147693362,
+      "page": "play"
+    },
+    {
+      "label": "low",
+      "duration": 5805.300000011921,
+      "n": 348,
+      "low": 59.523809523799216,
+      "fps": 59.94418989216926,
+      "ms": 16.682183908046003,
+      "p95": 16.80000000000291,
+      "p99": 16.80000000000291,
+      "cpuMedian": 7.0999999940395355,
+      "gpuMedian": 7.077888,
+      "draw": 161,
+      "tri": 562833,
+      "bytes": 195020164,
+      "backend": "WebGPU",
+      "buffer": [
+        1664,
+        1039
+      ],
+      "quality": 0,
+      "crowd": 14,
+      "traffic": 8,
+      "damage": 0,
+      "z": -129,
+      "speed": 0,
+      "audio": "running",
+      "rms": 0.03592658994648913,
+      "page": "play"
+    },
+    {
+      "label": "medium",
+      "duration": 5827.5,
+      "n": 319,
+      "low": 29.895366218232272,
+      "fps": 54.79310877892088,
+      "ms": 18.250470219435766,
+      "p95": 33.39999999999418,
+      "p99": 33.40000000000873,
+      "cpuMedian": 7,
+      "gpuMedian": 15.597567999999999,
+      "draw": 521,
+      "tri": 3037597,
+      "bytes": 219531293,
+      "backend": "WebGPU",
+      "buffer": [
+        2176,
+        1359
+      ],
+      "quality": 1,
+      "crowd": 32,
+      "traffic": 17,
+      "damage": 0,
+      "z": -129,
+      "speed": 0,
+      "audio": "running",
+      "rms": 0.04528401102661927,
+      "page": "play"
+    },
+    {
+      "label": "high",
+      "duration": 5853.5,
+      "n": 238,
+      "low": 17.9533213644518,
+      "fps": 40.88082723556297,
+      "ms": 24.461344537815076,
+      "p95": 50.09999999999127,
+      "p99": 50.10000000000582,
+      "cpuMedian": 9.199999988079071,
+      "gpuMedian": 21.495808000000004,
+      "draw": 625,
+      "tri": 3751781,
+      "bytes": 294267077,
+      "backend": "WebGPU",
+      "buffer": [
+        2560,
+        1599
+      ],
+      "quality": 2,
+      "crowd": 54,
+      "traffic": 26,
+      "damage": 0,
+      "z": -129,
+      "speed": 0,
+      "audio": "running",
+      "rms": 0.0671324323843406,
+      "page": "play"
+    },
+    {
+      "label": "high-css",
+      "duration": 11000.699999988079,
+      "n": 660,
+      "low": 59.523809523799216,
+      "fps": 59.951493791386916,
+      "ms": 16.68015151515153,
+      "p95": 16.80000000000291,
+      "p99": 16.80000000000291,
+      "cpuMedian": 8.099999994039536,
+      "gpuMedian": 9.043968,
+      "draw": 642,
+      "tri": 4653775,
+      "bytes": 180976879,
+      "backend": "WebGPU",
+      "buffer": [
+        1138,
+        711
+      ],
+      "quality": 2,
+      "crowd": 54,
+      "traffic": 26,
+      "damage": 0,
+      "z": -129,
+      "speed": 0,
+      "audio": "running",
+      "rms": 0.07326092621494108,
+      "page": "play"
+    },
+    {
+      "label": "sustained-0",
+      "duration": 15016.09999999404,
+      "n": 654,
+      "low": 11.33419689119107,
+      "fps": 43.32244751955802,
+      "ms": 23.082721712538234,
+      "p95": 50,
+      "p99": 50.10000000000582,
+      "cpuMedian": 9.099999994039536,
+      "gpuMedian": 19.79187200000001,
+      "draw": 647,
+      "tri": 4698647,
+      "bytes": 300930189,
+      "backend": "WebGPU",
+      "buffer": [
+        2560,
+        1599
+      ],
+      "quality": 2,
+      "crowd": 54,
+      "traffic": 26,
+      "damage": 0,
+      "z": -129,
+      "speed": 0,
+      "audio": "running",
+      "rms": 0.10081966076284019,
+      "page": "play"
+    },
+    {
+      "label": "sustained-1",
+      "duration": 15043.90000000596,
+      "n": 621,
+      "low": 19.05799074326073,
+      "fps": 41.27425111493646,
+      "ms": 24.22818035426733,
+      "p95": 50,
+      "p99": 50.10000000000582,
+      "cpuMedian": 9.099999994039536,
+      "gpuMedian": 21.168128000000003,
+      "draw": 650,
+      "tri": 4869329,
+      "bytes": 300930189,
+      "backend": "WebGPU",
+      "buffer": [
+        2560,
+        1599
+      ],
+      "quality": 2,
+      "crowd": 54,
+      "traffic": 26,
+      "damage": 0,
+      "z": -129,
+      "speed": 0,
+      "audio": "running",
+      "rms": 0.0709071156128347,
+      "page": "play"
+    },
+    {
+      "label": "sustained-2",
+      "duration": 15042.09999999404,
+      "n": 609,
+      "low": 19.960079840317043,
+      "fps": 40.476143002412634,
+      "ms": 24.70591133004925,
+      "p95": 50,
+      "p99": 50.10000000000582,
+      "cpuMedian": 9.400000005960464,
+      "gpuMedian": 21.495808000000004,
+      "draw": 648,
+      "tri": 5093291,
+      "bytes": 300930189,
+      "backend": "WebGPU",
+      "buffer": [
+        2560,
+        1599
+      ],
+      "quality": 2,
+      "crowd": 54,
+      "traffic": 26,
+      "damage": 0,
+      "z": -129,
+      "speed": 0,
+      "audio": "running",
+      "rms": 0.07274517165655027,
+      "page": "play"
+    },
+    {
+      "label": "sustained-3",
+      "duration": 15022.600000023842,
+      "n": 570,
+      "low": 14.992503748126591,
+      "fps": 37.96583075232291,
+      "ms": 26.339473684210525,
+      "p95": 50.10000000000582,
+      "p99": 66.60000000000582,
+      "cpuMedian": 10.5,
+      "gpuMedian": 23.724032,
+      "draw": 644,
+      "tri": 5077201,
+      "bytes": 300930189,
+      "backend": "WebGPU",
+      "buffer": [
+        2560,
+        1599
+      ],
+      "quality": 2,
+      "crowd": 54,
+      "traffic": 26,
+      "damage": 0,
+      "z": -129,
+      "speed": 0,
+      "audio": "running",
+      "rms": 0.07801831233818335,
+      "page": "play"
+    },
+    {
+      "label": "sustained-4",
+      "duration": 15017.59999999404,
+      "n": 520,
+      "low": 14.977533699451694,
+      "fps": 34.637801831806826,
+      "ms": 28.870192307692307,
+      "p95": 50.10000000000582,
+      "p99": 66.70000000001164,
+      "cpuMedian": 11.400000005960464,
+      "gpuMedian": 25.755648000000004,
+      "draw": 644,
+      "tri": 5169655,
+      "bytes": 300962557,
+      "backend": "WebGPU",
+      "buffer": [
+        2560,
+        1599
+      ],
+      "quality": 2,
+      "crowd": 54,
+      "traffic": 26,
+      "damage": 0,
+      "z": -129,
+      "speed": 0,
+      "audio": "running",
+      "rms": 0.05745280898887502,
+      "page": "play"
+    }
+  ],
+  "shots": {
+    "home": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 6.988628564227838
+    },
+    "street": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 7.34886573239055
+    },
+    "drive": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 7.353213275040616
+    },
+    "walk": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 7.486444814247079
+    },
+    "rain": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 6.744667638442479
+    },
+    "map": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 7.210858107617241
+    },
+    "low": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 7.411796801738092
+    },
+    "medium": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 7.439841984409213
+    },
+    "high": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 7.4379544150142465
+    },
+    "lens": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 7.290013147074205
+    },
+    "phone": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 7.140936163792503
+    },
+    "garden": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 7.268103483169398
+    },
+    "album": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 7.077556943973832
+    },
+    "wallet": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 6.954127819546557
+    },
+    "diagnostics": {
+      "width": 2560,
+      "height": 1600,
+      "entropy": 7.086073192360345
+    }
+  },
+  "checks": {
+    "brake": true,
+    "walk": true,
+    "multi": {
+      "angle": 0.4342957588937142,
+      "speed": 7.732248734410989
+    },
+    "returned": {
+      "page": "home",
+      "audio": "suspended"
+    },
+    "audioResumed": "running",
+    "tutorial": {
+      "story": 3,
+      "coins": 148
+    }
+  },
+  "errors": [],
+  "before": {
+    "batteryC": 42.3,
+    "level": 89
+  },
+  "launch": "242",
+  "env": {
+    "ready": true,
+    "gpuInterface": true,
+    "ua": "Chrome/158.0.8127.92",
+    "size": [
+      1138,
+      711
+    ],
+    "dpr": 2.25,
+    "webFullscreen": false,
+    "errors": [],
+    "backend": "WebGPU"
+  },
+  "memoryStart": {
+    "pssKiB": 363540,
+    "rssKiB": 554971
+  },
+  "texture": {
+    "source": "KTX2",
+    "format": 37808,
+    "mips": 11,
+    "anisotropy": 8,
+    "aa": "FXAA",
+    "sharp": 0
+  },
+  "player": [
+    {
+      "started": true,
+      "unmuted": true,
+      "sampleRate": 48000
+    }
+  ],
+  "activeTracks": 1,
+  "audio": {
+    "active": true,
+    "matches": 1,
+    "media": [
+      "Muted: false",
+      "streamVolume:10",
+      "Current: 1 (earpiece): 7, 2 (speaker): 10, 80 (bt_a2dp): 10, 400 (hdmi): 15, 8000 (remote_submix): 15, 4000000 (usb_headset): 10, 40000000 (default): 7",
+      "Devices: speaker(2)"
+    ]
+  },
+  "stability": [
+    {
+      "pssKiB": 573427,
+      "rssKiB": 778188,
+      "batteryC": 42.1,
+      "level": 89
+    },
+    {
+      "pssKiB": 574999,
+      "rssKiB": 779783,
+      "batteryC": 42.1,
+      "level": 89
+    },
+    {
+      "pssKiB": 614934,
+      "rssKiB": 819728,
+      "batteryC": 42.1,
+      "level": 89
+    },
+    {
+      "pssKiB": 637942,
+      "rssKiB": 842767,
+      "batteryC": 42.5,
+      "level": 89
+    },
+    {
+      "pssKiB": 659937,
+      "rssKiB": 864784,
+      "batteryC": 42.5,
+      "level": 89
+    }
+  ],
+  "thermalStatus": 0,
+  "after": {
+    "batteryC": 42.5,
+    "level": 89
+  },
+  "memoryEnd": {
+    "pssKiB": 628384,
+    "rssKiB": 833431
+  }
+}

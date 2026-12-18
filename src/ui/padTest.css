@@ -1,0 +1,323 @@
+#padTest::backdrop {
+  background: #020e19e8;
+}
+#padTest {
+  --edge: #99c8df31;
+  width: min(1220px, 93vw, 181vh);
+  max-width: calc(100vw - var(--safeL) - var(--safeR));
+  max-height: calc(100dvh - var(--safeT) - var(--safeB));
+  border: 1px solid var(--edge);
+  color: #f1f8ff;
+  font:
+    500 clamp(12px, 1.07vw, 16px)/1.35 'Segoe UI',
+    'Microsoft YaHei',
+    sans-serif;
+  background: radial-gradient(ellipse at 50% 30%, #112d41, #081725 72%);
+  margin: auto;
+  padding: 0;
+  border-radius: 20px;
+  overflow: auto;
+  touch-action: pan-y;
+  box-shadow: 0 28px 120px #0006;
+}
+#padTest .testBox {
+  padding: 2em 2.3em 1.2em;
+}
+#padTest header {
+  position: static;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#padTest h2 {
+  font-size: 1.96em;
+  line-height: 1.1;
+  margin: 0.25em 0 0;
+}
+#padTest header small {
+  font:
+    bold 0.71em 'Segoe UI',
+    sans-serif;
+  letter-spacing: 0.25em;
+  color: var(--mint);
+}
+#padTest #padAuto {
+  margin-left: auto;
+  margin-right: 0.7em;
+  padding: 0.66em 0.9em;
+  color: var(--mint);
+  background: #183e46;
+}
+#padTest #padAuto[hidden] {
+  display: none;
+}
+#padTest .connection i {
+  flex-shrink: 0;
+}
+#padTest #padStatus {
+  overflow-wrap: anywhere;
+}
+#padTestBack {
+  padding: 0.66em 1.3em;
+  background: #152b3d;
+  font-weight: 600;
+}
+#padTest .connection {
+  display: flex;
+  align-items: center;
+  gap: 0.65em;
+  margin: 1em 0 1.65em;
+  color: #aec3d4;
+  font-size: 0.92em;
+}
+#padTest .connection i {
+  width: 0.65em;
+  height: 0.65em;
+  background: #ffd05f;
+  border-radius: 50%;
+}
+#padTest.online .connection i {
+  background: var(--mint);
+  box-shadow: 0 0 10px #62ffdf4b;
+}
+#padTest .lab {
+  display: grid;
+  grid-template-columns: 1fr 2.3fr 1fr;
+  gap: 2%;
+  align-items: center;
+}
+#padTest .axisPanel {
+  background: #06131f7d;
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  padding: 1.16em;
+  min-width: 0;
+}
+#padTest h3 {
+  margin: 0 0 0.9em;
+  font-size: 1.12em;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#padTest h3 small {
+  padding: 0.12em 0.5em;
+  border: 1px solid;
+  border-radius: 6px;
+  color: var(--axis);
+  font: 800 0.88em 'Segoe UI';
+}
+#padTest .scope {
+  width: 100%;
+  max-height: 29vh;
+  overflow: visible;
+}
+#padTest .xy,
+#padTest .out,
+#padTest footer,
+#padTest .triggers {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#padTest .xy {
+  padding: 0.95em 0;
+  color: #91aabb;
+  font-family: Consolas, monospace;
+  font-size: 1.05em;
+}
+#padTest .xy b {
+  font-weight: 600;
+  color: white;
+}
+#padTest .out {
+  border-top: 1px solid var(--edge);
+  padding-top: 0.9em;
+  color: #acd0e5;
+  font-size: 0.95em;
+}
+#padTest .out strong {
+  color: var(--axis);
+}
+#padTest .triggers {
+  margin: auto 5% 1.2em;
+  gap: 9%;
+}
+#padTest .triggers > div {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.62em;
+}
+#padTest .triggers div div {
+  flex: 1;
+  min-width: 1.8em;
+  background: #49637a69;
+  border-radius: 6px;
+  height: 0.52em;
+  overflow: hidden;
+}
+#padTest .triggers i,
+#padTest .holdLine i {
+  width: 100%;
+  height: 100%;
+  display: block;
+  transform-origin: left;
+  background: var(--mint);
+}
+#padTest .triggers strong {
+  font:
+    700 1em Consolas,
+    monospace;
+  min-width: 2.5em;
+  text-align: right;
+}
+#padTest .triggers b {
+  border: 1px solid #75a0b9;
+  color: white;
+  border-radius: 9px 9px 5px 5px;
+  min-width: 2.4em;
+  padding: 0.16em 0.38em;
+  text-align: center;
+}
+#padTest .triggers .lit b {
+  background: var(--mint);
+  color: #082334;
+}
+#padTest .testerBody {
+  width: 100%;
+  max-height: 43vh;
+}
+#padTest text {
+  text-anchor: middle;
+  dominant-baseline: middle;
+  fill: currentColor;
+  stroke: none;
+  font-family: 'Segoe UI', sans-serif;
+  font-weight: 800;
+}
+#padTest .testerBody [data-push] {
+  color: #ebf4ff;
+}
+#padTest[data-style='xbox'] [data-push='0'] {
+  color: #90eb67;
+}
+#padTest[data-style='xbox'] [data-push='1'] {
+  color: #ff766c;
+}
+#padTest[data-style='xbox'] [data-push='2'] {
+  color: #65bcff;
+}
+#padTest[data-style='xbox'] [data-push='3'] {
+  color: #ffda52;
+}
+#padTest .testerBody [data-push].lit:not([data-push='0'], [data-push='1'], [data-push='2'], [data-push='3']) {
+  color: var(--mint);
+}
+#padTest .testerBody .lit .surface {
+  fill: currentColor;
+  stroke: white;
+  stroke-width: 3px;
+}
+#padTest .testerBody .lit text {
+  fill: #071725;
+}
+#padTest .testerBody .lit path:not(.surface) {
+  stroke: #071725;
+}
+#padTest #pressedKeys {
+  display: block;
+  width: 100%;
+  font-family: inherit;
+  min-height: 1.5em;
+  text-align: center;
+  color: #b7dbed;
+  font-weight: 600;
+  font-size: 1em;
+  line-height: 1.5;
+}
+#padTest footer {
+  margin-top: 1.65em;
+  color: #afc6d4;
+  padding-top: 1em;
+  border-top: 1px solid var(--edge);
+  font-size: 0.89em;
+  gap: 1em;
+}
+#padTest #exitHold {
+  font-weight: 700;
+  color: var(--mint);
+}
+#padTest .holdLine {
+  height: 3px;
+  margin-top: 0.72em;
+}
+#padTest .holdLine i {
+  transform: scaleX(var(--held, 0));
+}
+body:has(#padTest[open]) #padHint {
+  display: none !important;
+}
+@media (max-height: 600px), (max-width: 960px) {
+  #padTest {
+    width: min(95vw, 205vh);
+    font-size: 12px;
+  }
+  #padTest .testBox {
+    padding: 0.95em 1.4em 0.55em;
+  }
+  #padTest header small {
+    display: none;
+  }
+  #padTest h2 {
+    font-size: 1.56em;
+    margin: 0;
+  }
+  #padTest .connection {
+    margin: 0.45em 0 0.8em;
+  }
+  #padTest .axisPanel {
+    padding: 0.66em;
+  }
+  #padTest h3 {
+    margin-bottom: 0.32em;
+  }
+  #padTest .xy {
+    padding: 0.5em 0;
+    font-size: 0.95em;
+  }
+  #padTest .out {
+    padding-top: 0.5em;
+  }
+  #padTest .triggers {
+    margin: 0 0 0.45em;
+  }
+  #padTest footer {
+    margin-top: 0.9em;
+    padding-top: 0.7em;
+  }
+}
+@media (max-aspect-ratio: 6/5) {
+  #padTest .lab {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  #padTest .center {
+    grid-row: 1;
+    grid-column: 1/-1;
+  }
+  #padTest .testerBody {
+    max-height: 34vh;
+  }
+  #padTest .scope {
+    max-height: 17vh;
+  }
+  #padTest footer {
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 740px) {
+  #padTest .xy label b {
+    display: block;
+  }
+}

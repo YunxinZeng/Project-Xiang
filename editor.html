@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>街区工坊 · Project Xiang</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <header>
+      <b>◢◢　PROJECT XIANG</b><span>街区工坊　/　长沙</span><button id="undo">↶ 撤销</button
+      ><button id="redo">↷ 重做</button><button id="save">导出区块</button
+      ><label class="btn">导入<input id="import" type="file" accept=".json" /></label
+      ><a class="btn accent" href="./?preview">实景预览 ↗</a><a href="./">游戏</a>
+    </header>
+    <main>
+      <section>
+        <canvas id="city"></canvas>
+        <div class="tools">
+          <select id="filter">
+            <option value="">全部图层</option>
+            <option value="buildings">建筑</option>
+            <option value="roads">道路</option>
+            <option value="facilities">设施</option></select
+          ><select id="stop"></select
+          ><label><input id="compare" type="checkbox" checked /> 叠加原图</label><button id="plus">＋</button
+          ><button id="minus">−</button>
+        </div>
+        <div class="status"><span id="cursor"></span><span>© OpenStreetMap contributors　·　ODbL</span></div>
+        <div class="cross"></div>
+      </section>
+      <aside>
+        <small id="revision"></small>
+        <h1 id="name">选择实体</h1>
+        <div class="row">
+          <button id="building">＋建筑</button><button id="road">＋道路</button
+          ><button id="place">＋设施</button>
+        </div>
+        <p id="hint">点击地图选择，拖动底图平移，滚轮缩放。拖动顶点编辑轮廓。十字中心添加实体。</p>
+        <div id="inspector"></div>
+        <details open>
+          <summary>贡献资料</summary>
+          <label>区块名称<input id="block" value="wuyi" /></label>
+          <label>资料来源<input id="source" placeholder="测绘记录或来源网址" /></label>
+          <label>数据许可<input id="license" placeholder="许可及署名" /></label>
+          <p>导出包含当前区块全部修改。照片只在本机保存，贡献前请核对授权。</p>
+          <div id="history"></div>
+        </details>
+        <details id="photoBox">
+          <summary>参考照片与同机位对照</summary>
+          <div id="pose"></div>
+          <button id="locate">用十字中心作机位</button>
+          <label>作者与授权<input id="credit" placeholder="自摄 / 已获授权" /></label>
+          <label class="btn"
+            >添加本机照片<input id="photo" type="file" accept="image/jpeg,image/png,image/webp"
+          /></label>
+          <div id="gallery"></div>
+        </details>
+      </aside>
+    </main>
+    <script type="module" src="./src/editor/main.ts"></script>
+  </body>
+</html>

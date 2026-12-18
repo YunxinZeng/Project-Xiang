@@ -1,0 +1,28 @@
+{
+  "files": {
+    "includes": [
+      "src/**/*.ts",
+      "tools/**/*.mjs",
+      "tests/**/*.mjs"
+    ]
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "none",
+      "correctness": {
+        "noUnusedVariables": "warn",
+        "noUnusedImports": "warn",
+        "noUnreachable": "error",
+        "useIsNan": "error",
+        "noInvalidUseBeforeDeclaration": "error"
+      },
+      "suspicious": {
+        "noDuplicateObjectKeys": "error",
+        "noDebugger": "error",
+        "noAssignInExpressions": "off",
+        "noDoubleEquals": "off"
+      }
+    }
+  }
+}

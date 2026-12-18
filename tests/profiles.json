@@ -1,0 +1,26 @@
+[
+  {
+    "name": "iPhone 17 Pro · CSS 模拟",
+    "width": 874,
+    "height": 402,
+    "hz": 20,
+    "quality": 0,
+    "touch": true
+  },
+  {
+    "name": "Y700 无极版 · CSS 模拟",
+    "width": 1280,
+    "height": 800,
+    "hz": 15,
+    "quality": 0,
+    "touch": true
+  },
+  {
+    "name": "RTX 5090 Laptop",
+    "width": 3440,
+    "height": 1440,
+    "hz": 60,
+    "quality": 2,
+    "touch": false
+  }
+]

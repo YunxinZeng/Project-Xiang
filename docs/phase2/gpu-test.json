@@ -1,0 +1,137 @@
+{
+  "errors": [],
+  "kind": "gpu",
+  "backend": "WebGPU",
+  "full": true,
+  "start": {
+    "yaw": 3.165592654309947,
+    "locked": true,
+    "page": "play",
+    "audio": "running",
+    "rms": 0.01394635220418265,
+    "z": -129,
+    "count": {
+      "people": 54,
+      "cars": 26,
+      "yielding": 0,
+      "stagger": 0
+    },
+    "errors": [],
+    "stats": {
+      "fps": 56.25,
+      "frameMs": 17.77777777777778,
+      "cpuMs": 6.699999999254942,
+      "gpuMs": 0.98304,
+      "draw": 460,
+      "tri": 2829009,
+      "bytes": 187028991,
+      "backend": "WebGPU",
+      "count": 100
+    }
+  },
+  "mouse": {
+    "yaw": 4.645780358110443,
+    "locked": true,
+    "page": "play",
+    "audio": "running",
+    "rms": 0.026430979472471194,
+    "z": -129,
+    "count": {
+      "people": 54,
+      "cars": 26,
+      "yielding": 0,
+      "stagger": 0
+    },
+    "errors": [],
+    "stats": {
+      "fps": 56.253515844740306,
+      "frameMs": 17.776666666666664,
+      "cpuMs": 6.5,
+      "gpuMs": 1.179648,
+      "draw": 383,
+      "tri": 4160689,
+      "bytes": 190832659,
+      "backend": "WebGPU",
+      "count": 127
+    }
+  },
+  "horn": {
+    "yaw": 4.69044188597705,
+    "locked": true,
+    "page": "play",
+    "audio": "running",
+    "rms": 0.06620328764954271,
+    "z": -129,
+    "count": {
+      "people": 54,
+      "cars": 26,
+      "yielding": 2,
+      "stagger": 0
+    },
+    "errors": [],
+    "stats": {
+      "fps": 58.723737439645056,
+      "frameMs": 17.028888888888886,
+      "cpuMs": 8,
+      "gpuMs": 1.4417920000000002,
+      "draw": 379,
+      "tri": 4155822,
+      "bytes": 190876605,
+      "backend": "WebGPU",
+      "count": 151
+    }
+  },
+  "pause": {
+    "yaw": 4.69044188597705,
+    "locked": false,
+    "page": "home",
+    "audio": "suspended",
+    "rms": 0.06620328764954271,
+    "z": -129,
+    "count": {
+      "people": 54,
+      "cars": 26,
+      "yielding": 2,
+      "stagger": 0
+    },
+    "errors": [],
+    "stats": {
+      "fps": 59.339355179007065,
+      "frameMs": 16.85222222222222,
+      "cpuMs": 4.899999998509884,
+      "gpuMs": 1.31072,
+      "draw": 379,
+      "tri": 4155822,
+      "bytes": 190876605,
+      "backend": "WebGPU",
+      "count": 178
+    }
+  },
+  "driving": {
+    "yaw": 3.1891991241423985,
+    "locked": true,
+    "page": "play",
+    "audio": "running",
+    "rms": 0.06879011728668928,
+    "z": -118.67213439941406,
+    "count": {
+      "people": 54,
+      "cars": 26,
+      "yielding": 1,
+      "stagger": 0
+    },
+    "errors": [],
+    "stats": {
+      "fps": 60.00400026668443,
+      "frameMs": 16.66555555555556,
+      "cpuMs": 5.400000002235174,
+      "gpuMs": 1.048576,
+      "draw": 472,
+      "tri": 2791877,
+      "bytes": 191001481,
+      "backend": "WebGPU",
+      "count": 325
+    }
+  },
+  "saved": 1.42
+}

@@ -1,0 +1,16 @@
+name: 街区核对
+description: 反馈路口、招牌、建筑或设施偏差
+body:
+  - type: input
+    id: id
+    attributes:
+      label: 图层和稳定 ID，或路口名称
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: 方位、差异、数据来源、采集日期、授权范围和置信度
+      description: 不要附未获许可的街景、地图瓦片或包含私人信息的原始照片。
+    validations:
+      required: true

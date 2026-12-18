@@ -1,0 +1,222 @@
+.visualPrefs .ngx {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-right: 5px;
+  color: #f0f7fb;
+  scrollbar-color: #75e5cb6b transparent;
+  scrollbar-width: thin;
+}
+.ngx > * {
+  flex-shrink: 0;
+}
+.ngx p,
+.ngx details {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #b4cbd7;
+  margin: 0;
+}
+.ngx summary {
+  cursor: pointer;
+  padding: 6px 0;
+}
+.ngx .engine {
+  border: 1px solid #89ebd54d;
+  border-radius: 10px;
+  display: grid;
+  gap: 10px;
+  padding: 18px 20px;
+  background: linear-gradient(110deg, #12414b, #122d3f 73%, #163b45);
+}
+.ngx .engine small,
+.ngx #neural small {
+  color: #8ff8d8;
+  letter-spacing: 2px;
+  font-weight: 700;
+  font-size: 11px;
+}
+.ngx #neural small {
+  letter-spacing: 0;
+  padding: 3px 6px;
+  background: #5ceec01f;
+  border-radius: 4px;
+}
+.ngx h2,
+.ngx h3 {
+  margin: 0;
+}
+.ngx h3 {
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: #c5dbe7;
+}
+.ngx .meter,
+.ngxLine,
+.ngx #neural {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.ngx .meter {
+  font-size: clamp(16px, 1.38vw, 22px);
+  font-variant-numeric: tabular-nums;
+}
+.ngx .meter output,
+.ngx #neural[aria-checked='true'] strong {
+  color: #87fcdc;
+  font-weight: 700;
+}
+.ngx .frameCost,
+.ngxLine {
+  font-size: 13px;
+  color: #c7dae6;
+}
+.ngxLine {
+  padding: 10px 0;
+  border-bottom: 1px solid #aacbdb29;
+}
+.ngx .ngxModes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+#shell.prefOpen #menuBody .ngx button {
+  justify-content: center;
+  border: 1px solid #a1c5dc38;
+  min-height: 42px;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+#shell.prefOpen #menuBody .ngx #neural {
+  justify-content: space-between;
+}
+#shell.prefOpen #menuBody .ngx #startRTX:not([hidden]),
+#shell.prefOpen #menuBody .ngx button[aria-pressed='true'] {
+  background: var(--mint);
+  color: #092b35;
+  font-weight: 700;
+}
+#shell .ngx [hidden] {
+  display: none !important;
+}
+.ngx .tuning {
+  display: grid;
+  gap: 13px;
+  padding: 10px 12px;
+}
+.ngx .tuning label {
+  display: grid;
+  grid-template-columns: 85px 1fr 48px;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+.ngx .tuning input {
+  width: 100%;
+  margin: 0;
+  accent-color: var(--mint);
+}
+.ngx .tuning output {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.ngx .tuning label:has(:disabled) {
+  opacity: 0.45;
+}
+@media (max-height: 760px) {
+  .visualPrefs .ngx {
+    gap: 7px;
+  }
+  .ngx .engine {
+    padding: 12px 16px;
+  }
+  .ngx .tuning {
+    gap: 8px;
+  }
+  .ngx p {
+    font-size: 13px;
+  }
+}
+
+#shell.prefOpen #menuBody .ngx #neural {
+  min-height: 48px;
+  height: auto;
+  align-items: center;
+  flex-wrap: nowrap;
+}
+#shell.prefOpen #menuBody .ngx #neural small {
+  display: inline-block;
+  max-width: none;
+  line-height: 16px;
+  vertical-align: middle;
+  margin: 0 0 0 5px;
+}
+#shell.prefOpen #menuBody .ngx .meter output {
+  width: auto;
+  white-space: nowrap;
+  font:
+    700 15px 'Segoe UI',
+    'Microsoft YaHei',
+    sans-serif;
+}
+#shell.prefOpen #menuBody .ngx #neural strong {
+  white-space: nowrap;
+}
+body[data-page='rtx'] #shell.prefOpen {
+  background: linear-gradient(113deg, #03101af5, #091b29f2 48%, #0e2132d9);
+}
+body[data-page='rtx'] #shell.prefOpen .rail {
+  padding-top: max(var(--safeT), 16px);
+}
+body[data-page='rtx'] .ngx .frameCost {
+  font-variant-numeric: tabular-nums;
+}
+body[data-page='rtx'] .ngx p {
+  max-width: 48em;
+  text-align: left;
+}
+body[data-page='rtx'] .ngx summary {
+  font-size: 13px;
+}
+.ngx .ngxSpeed {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 8px;
+}
+#shell.prefOpen #menuBody .ngx [role='switch'] {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  align-items: center;
+  height: auto;
+}
+#shell.prefOpen #menuBody .ngx [role='switch'] strong {
+  font-size: 13px;
+  color: #aec6d4;
+}
+#shell.prefOpen #menuBody .ngx [role='switch'][aria-checked='true'] {
+  border-color: #7fe7cd85;
+  background: linear-gradient(110deg, #164445, #163744);
+}
+#shell.prefOpen #menuBody .ngx [role='switch'][aria-checked='true'] strong {
+  color: #85fcdc;
+}
+#shell.prefOpen #menuBody .ngx button:disabled {
+  opacity: 0.6;
+  cursor: default;
+}
+#shell.prefOpen #menuBody .ngx button:focus-visible {
+  outline: 2px solid #f0faff;
+  outline-offset: -3px;
+}
+.ngx .ngxCounts {
+  font-variant-numeric: tabular-nums;
+}
+#shell.prefOpen #menuBody .ngx #fgInfo,
+#shell.prefOpen #menuBody .ngx #rtInfo {
+  font-size: 13px;
+  line-height: 1.5;
+}

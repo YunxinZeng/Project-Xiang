@@ -1,0 +1,20 @@
+{
+  "id": "xiang.ngx",
+  "version": "1.0.0",
+  "abi": 1,
+  "backend": "D3D12",
+  "binaries": [
+    {
+      "path": "XiangNGX.dll",
+      "sha256": "f41bdf9b45ded09b4cb719ead0d0db69f0deb35c4e8d4f4b640f6f5ad7fdb02f"
+    },
+    {
+      "path": "XiangRTX.exe",
+      "sha256": "b4fbda4cd01d3a0a6e9d32180a9801e50b45dc93aee95b01c5993ae1777a5bed"
+    },
+    {
+      "path": "XiangStreamline.exe",
+      "sha256": "aad29a2b9e3e0705c4284299e25dbaa03636fb6dd0707a51b55c8b76f607f82e"
+    }
+  ]
+}

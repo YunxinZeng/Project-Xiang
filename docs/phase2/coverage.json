@@ -1,0 +1,11 @@
+{
+  "buildings": 3487,
+  "roads": 789,
+  "facilities": 163,
+  "tiles": 218,
+  "osmHeight": 111,
+  "levelsOnly": 8,
+  "width": 0,
+  "lanes": 225,
+  "sidewalk": 18
+}

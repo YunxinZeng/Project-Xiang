@@ -1,0 +1,30 @@
+
+> project-xiang@0.2.0 test
+> node --test tests/*.test.mjs
+
+✔ deadline, parked pickup, no double payout or duplicate stamp (0.9108ms)
+✔ district identity, geometry, model safety and edit replacement (0.8423ms)
+✔ physical contact 3/0/false/60 (119.4289ms)
+✔ physical contact 32/0.52/true/60 (16.3125ms)
+✔ physical contact 32/0.52/true/15 (13.7198ms)
+✔ physical contact 32/0.52/true/20 (12.3835ms)
+✔ physical contact 27/-0.3/false/8 (13.9338ms)
+✔ dense pedestrian and vehicle contact, braking and recovery (51.2974ms)
+✔ camera sweep and repeated tile obstacle lifecycle (8.1604ms)
+✔ bounded catch-up, turning, handbrake and long-run stability (167.6565ms)
+✔ controller walks over a low step and ramp, stops before tall barrier (12.359ms)
+✔ same Rapier integration at low-end frame cadences, including frame spikes (29.0375ms)
+✔ OSM landmarks, orientation and heights (0.6178ms)
+✔ longitude and latitude scaling is in metres, east positive and north negative (0.1659ms)
+✔ directed routing respects one-way streets and pedestrian shortcuts (0.4846ms)
+✔ six destinations connected in both modes from spawn (59.5878ms)
+✔ Rapier CCD and switchable capsule stop at IFS west facade (189.1026ms)
+✔ closed-loop route following takes Huangxing turn without wall penetration (1324.8538ms)
+ℹ tests 18
+ℹ suites 0
+ℹ pass 18
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1693.4484

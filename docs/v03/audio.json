@@ -1,0 +1,42 @@
+{
+  "motor": {
+    "matched": 1,
+    "maximum": 0.24884344637393951,
+    "average": 0.23857608318328857,
+    "state": "running",
+    "mix": 0.10911863681046614,
+    "mode": "驾驶"
+  },
+  "horn": {
+    "matched": 1,
+    "maximum": 0.706871747970581,
+    "average": 0.6929528439044952,
+    "state": "running",
+    "mix": 0.2756188373708273,
+    "mode": "驾驶"
+  },
+  "pause": {
+    "matched": 1,
+    "maximum": 0,
+    "average": 0,
+    "state": "suspended",
+    "mix": 0.2811585702619708,
+    "mode": "驾驶"
+  },
+  "rain": {
+    "matched": 1,
+    "maximum": 0.35682451725006104,
+    "average": 0.319789234995842,
+    "state": "running",
+    "mix": 0.10482182164499634,
+    "mode": "驾驶"
+  },
+  "steps": {
+    "matched": 1,
+    "maximum": 0.33909767866134644,
+    "average": 0.12234387911252609,
+    "state": "running",
+    "mix": 0,
+    "mode": "步行"
+  }
+}

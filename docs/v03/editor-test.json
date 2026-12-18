@@ -1,0 +1,13 @@
+{
+  "errors": [],
+  "kind": "editor",
+  "models": [
+    "gltf",
+    "glb"
+  ],
+  "data": {
+    "building": 23,
+    "credit": 1160,
+    "errors": []
+  }
+}

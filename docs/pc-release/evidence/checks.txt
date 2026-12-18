@@ -1,0 +1,75 @@
+PC / Windows · 2026-12-18
+Checked 132 files in 13ms. No fixes applied.
+All matched files use Prettier code style!
+  buildings: 3487,
+  roads: 789,
+  facilities: 163,
+  tiles: 218,
+已安装 demo.glass 1.0.0
+已安装 demo.glass 1.1.0
+已安装 demo.glass 1.0.0
+已安装 demo.coupe 1.0.0
+已安装 demo.glass 1.0.0
+ℹ tests 70
+ℹ suites 0
+ℹ pass 70
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 856.8818
+vite v8.4.2 building client environment for production...
+✓ built in 514ms
+已安装 xiang.people 1.0.0
+已安装 xiang.road2k 1.0.0
+已安装 xiang.road4k 1.0.0
+已安装 xiang.coupes 1.0.0
+已安装 xiang.glass 1.0.0
+已安装 xiang.ultra 1.0.0
+PC remap + haptics + gamepad + course
+  swap: true,
+  controls: true,
+  waitTime: 0,
+  passed: true
+Chrome production
+PASS
+Jobs
+jobs passed
+Shared scooter
+restored returned scooter { at: [ -135, -124.65182495117188 ], yaw: 3.141592653589793 }
+scan, mount, save, dismount, restore, ride, fast exit blocked, stop and return passed
+walk and sprint [
+  [ 2.319999933242798, 4 ],
+  [ 5.900000095367432, 5 ],
+  [ 2.319999933242798, 4 ]
+]
+Controls / emulated touch
+PASS bronze entry, no phantom board
+PASS clock entry
+PASS game camera JPEG
+PASS isolated photo delete
+PASS pinch to Local
+PASS drag persisted
+PASS gas held
+PASS connect release + hotkey suppression
+PASS analog trigger
+PASS pad disconnect
+PASS remap
+PASS prompt remapped
+PASS remapped control
+PASS blur release
+PASS all
+D3D12 scripted pads before proxy update
+PASS rapid press and release ["pad","play","",0,false,{"throttle":0,"turn":0,"rx":0,"ry":0,"brake":false,"service":false,"sprint":false},true,false]
+scripted motors 0 2875 20349 65
+scripted motors 0 0 0 0
+scripted motors 0 4897 9402 75
+scripted motors 0 0 0 0
+PASS controller boarding and graphics menu
+PASS scripted XInput ["pad","home","play",0,false,{"throttle":0,"turn":0,"rx":0,"ry":0,"brake":false,"service":false,"sprint":false},true,false] []
+D3D12 scripted pads after proxy update
+PASS rapid press and release ["pad","play","",0,false,{"throttle":0,"turn":0,"rx":0,"ry":0,"brake":false,"service":false,"sprint":false},true,false]
+scripted motors 0 2875 20349 65
+scripted motors 0 0 0 0
+PASS controller boarding and graphics menu
+PASS scripted XInput ["pad","home","play",0,false,{"throttle":0,"turn":0,"rx":0,"ry":0,"brake":false,"service":false,"sprint":false},true,false] []

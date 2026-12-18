@@ -1,0 +1,125 @@
+{
+  "version": "158.0.8127.37",
+  "test": "rolling",
+  "errors": [],
+  "data": {
+    "config": [
+      "WebGPU",
+      {
+        "profile": "桌面",
+        "css": [
+          1600,
+          900
+        ],
+        "dpr": 1,
+        "buffer": [
+          1600,
+          900
+        ],
+        "requestedScale": 1,
+        "sceneTarget": [
+          1600,
+          900
+        ],
+        "aoSamples": 8,
+        "mirrorScale": 0.5,
+        "aoTarget": [
+          800,
+          450
+        ],
+        "dynamicFactor": 1,
+        "texture": [
+          1024,
+          1024
+        ],
+        "device": "GPUDevice",
+        "adapter": "nvidia blackwell",
+        "maxDimension": 8192,
+        "source": "KTX2",
+        "format": 36492,
+        "mips": 11,
+        "anisotropy": 8,
+        "aa": "FXAA",
+        "sharp": 0
+      },
+      {
+        "hour": 17.52,
+        "cycle": 0,
+        "rain": 0,
+        "wet": 0.74,
+        "cloud": 0.49,
+        "haze": 0.76,
+        "exposure": 0.94,
+        "light": 1,
+        "night": 1,
+        "bloom": 0.21,
+        "ao": 0.69,
+        "reflection": 0.78,
+        "shadow": 1,
+        "fov": 60,
+        "detail": 38,
+        "pixelMode": 3,
+        "aa": 1,
+        "filtering": 8,
+        "sharp": 0,
+        "scale": 1,
+        "distance": 465,
+        "traffic": 26,
+        "crowd": 54,
+        "quality": 2
+      },
+      19
+    ],
+    "menu": {
+      "page": "custom",
+      "mode": "驾驶",
+      "x": -126.13990020751953,
+      "z": -118.99613952636719,
+      "speed": 12.055331624966428,
+      "view": 3.165592653589793,
+      "car": 1,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "",
+      "toast": "",
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "rolling": {
+      "page": "custom",
+      "mode": "驾驶",
+      "x": -126.13990020751953,
+      "z": -118.99613952636719,
+      "speed": 12.055331624966428,
+      "view": 3.165592653589793,
+      "car": 1,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "",
+      "toast": "",
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "end": [
+      {
+        "page": "custom",
+        "mode": "驾驶",
+        "x": -126.13990020751953,
+        "z": -118.99613952636719,
+        "speed": 12.055331624966428,
+        "view": 3.165592653589793,
+        "car": 1,
+        "device": "keyboard",
+        "gas": 0,
+        "scan": false,
+        "quest": "",
+        "toast": "",
+        "coins": 0,
+        "heading": 3.1655926543154598
+      },
+      []
+    ]
+  }
+}

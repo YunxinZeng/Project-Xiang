@@ -1,0 +1,51 @@
+[
+  {
+    "ua": "Mozilla/5.0 (Linux; Android 17; sdk_gphone64_x86_64 Build/CE2A.260420.051.A2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
+    "gpu": true,
+    "ready": true,
+    "stats": {
+      "fps": 56.846892369883754,
+      "frameMs": 17.59111111111112,
+      "cpuMs": 6.899999999994179,
+      "gpuMs": null,
+      "draw": 119,
+      "tri": 369994,
+      "bytes": 111394536,
+      "backend": "WebGL2",
+      "count": 384
+    },
+    "text": "PROJECT\nXIANG\n数字长沙\n进入长沙\n↗\n城市任务\n地图导航\n画质与性能\n声音设置\n操控设置\n本地存档\n城市编辑器　↗\n⛶　全屏　 Alt ↵",
+    "errors": [],
+    "viewport": [
+      914,
+      411
+    ],
+    "z": -129,
+    "mode": "驾驶"
+  },
+  {
+    "ua": "Mozilla/5.0 (Linux; Android 17; sdk_gphone64_x86_64 Build/CE2A.260420.051.A2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/145.0.7632.218 Mobile Safari/537.36",
+    "gpu": true,
+    "ready": true,
+    "stats": {
+      "fps": 12.49982639130012,
+      "frameMs": 80.00111111111111,
+      "cpuMs": 9.80000000000291,
+      "gpuMs": null,
+      "draw": 125,
+      "tri": 397426,
+      "bytes": 110808360,
+      "backend": "WebGL2",
+      "count": 415
+    },
+    "text": "PROJECT XIANG\n长沙 / 黄兴中路\nⅡ\n⛶\n驾驶\n任务\n解放西路\n399 m\nN\n© OpenStreetMap contributors\nD4\n079\nKM/H\n上下车互动鸣笛制动▼▲⇧",
+    "errors": [],
+    "viewport": [
+      914,
+      411
+    ],
+    "z": -82.1270523071289,
+    "mode": "驾驶",
+    "audio": "running"
+  }
+]

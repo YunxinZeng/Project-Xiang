@@ -1,0 +1,72 @@
+{
+  "errors": [],
+  "kind": "jobs",
+  "exit": {
+    "p": {
+      "coins": 0,
+      "stamps": [],
+      "wins": 0
+    },
+    "z": -128.95729064941406,
+    "x": -124.12051391601562,
+    "walk": true,
+    "park": true,
+    "page": "play",
+    "model": 0
+  },
+  "jobs": [
+    {
+      "p": {
+        "coins": 160,
+        "stamps": [],
+        "wins": 1
+      },
+      "z": 0.5595310926437378,
+      "x": -129.00906372070312,
+      "walk": false,
+      "park": false,
+      "page": "custom",
+      "model": 0
+    },
+    {
+      "p": {
+        "coins": 260,
+        "stamps": [],
+        "wins": 2
+      },
+      "z": -39.91484069824219,
+      "x": -128.03817749023438,
+      "walk": false,
+      "park": false,
+      "page": "custom",
+      "model": 0
+    },
+    {
+      "p": {
+        "coins": 380,
+        "stamps": [],
+        "wins": 3
+      },
+      "z": 4.2805705070495605,
+      "x": -129.099853515625,
+      "walk": false,
+      "park": false,
+      "page": "custom",
+      "model": 1
+    }
+  ],
+  "restore": {
+    "p": {
+      "coins": 380,
+      "stamps": [],
+      "wins": 3
+    },
+    "z": 4.2805705070495605,
+    "x": -129.099853515625,
+    "walk": false,
+    "park": false,
+    "page": "play",
+    "model": 1
+  },
+  "dialog": 5
+}

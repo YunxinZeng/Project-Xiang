@@ -1,0 +1,51 @@
+{
+  "name": "project-xiang",
+  "version": "0.6.6",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "build:desktop": "npm run build && node tools/packs/stage.mjs",
+    "packs": "node tools/packs/manager.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "map": "node tools/import.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check:browser": "node tools/browser.mjs",
+    "bench": "node tools/browser.mjs --bench",
+    "format": "prettier --write src tools tests index.html editor.html vite.config.ts capacitor.config.ts",
+    "start": "node tools/serve.mjs",
+    "textures": "node tools/texture.mjs && node tools/basis.mjs",
+    "experience": "node tools/experience.mjs && node tools/display.mjs && node tools/controls.mjs",
+    "tablet": "node tools/tablet.mjs --final --stress",
+    "verify": "npm run validate && npm run lint && npm test && npm run build && node tools/browser.mjs --prod && node tools/play.mjs --gl && node tools/play.mjs --gpu && node tools/play.mjs --jobs && node tools/play.mjs --contact && node tools/play.mjs --editor && npm run experience",
+    "lint": "biome lint src tools tests && prettier --check src tools tests index.html editor.html vite.config.ts capacitor.config.ts",
+    "validate": "node tools/validate.mjs",
+    "soak": "node tools/play.mjs --soak",
+    "native": "npm run build && cap sync",
+    "notices": "node tools/notices.mjs",
+    "visual": "node tools/visual.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.7.1",
+    "@capacitor/app": "8.1.2",
+    "@capacitor/core": "8.7.1",
+    "@capacitor/ios": "8.7.1",
+    "@capacitor/preferences": "8.0.1",
+    "@dimforge/rapier3d-compat": "0.21.0",
+    "jsqr": "1.4.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@capacitor/cli": "8.7.1",
+    "@types/three": "0.187.0",
+    "fast-xml-parser": "5.12.1",
+    "playwright-core": "1.66.0",
+    "pngjs": "7.0.0",
+    "prettier": "3.10.2",
+    "sharp": "0.35.6",
+    "typescript": "7.0.2",
+    "vite": "8.4.2"
+  }
+}

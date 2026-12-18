@@ -1,0 +1,176 @@
+{
+  "version": "158.0.8127.37",
+  "test": "race",
+  "errors": [],
+  "data": {
+    "config": [
+      "WebGPU",
+      {
+        "profile": "桌面",
+        "css": [
+          1600,
+          900
+        ],
+        "dpr": 1,
+        "buffer": [
+          1600,
+          900
+        ],
+        "requestedScale": 1,
+        "sceneTarget": [
+          1600,
+          900
+        ],
+        "aoSamples": 8,
+        "mirrorScale": 0.5,
+        "aoTarget": [
+          800,
+          450
+        ],
+        "dynamicFactor": 1,
+        "texture": [
+          1024,
+          1024
+        ],
+        "device": "GPUDevice",
+        "adapter": "nvidia blackwell",
+        "maxDimension": 8192,
+        "source": "KTX2",
+        "format": 36492,
+        "mips": 11,
+        "anisotropy": 8,
+        "aa": "FXAA",
+        "sharp": 0
+      },
+      {
+        "hour": 17.52,
+        "cycle": 0,
+        "rain": 0,
+        "wet": 0.74,
+        "cloud": 0.49,
+        "haze": 0.76,
+        "exposure": 0.94,
+        "light": 1,
+        "night": 1,
+        "bloom": 0.21,
+        "ao": 0.69,
+        "reflection": 0.78,
+        "shadow": 1,
+        "fov": 60,
+        "detail": 38,
+        "pixelMode": 3,
+        "aa": 1,
+        "filtering": 8,
+        "sharp": 0,
+        "scale": 1,
+        "distance": 465,
+        "traffic": 26,
+        "crowd": 54,
+        "quality": 2
+      },
+      19
+    ],
+    "stationary": {
+      "page": "play",
+      "mode": "驾驶",
+      "x": -125.9000015258789,
+      "z": -129,
+      "speed": 0,
+      "view": 3.165592653589793,
+      "car": 1,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "起步即计时　·　W　加速",
+      "toast": "",
+      "active": {
+        "id": "sprint",
+        "i": 0,
+        "time": 0,
+        "last": [
+          -125.9000015258789,
+          -129
+        ],
+        "splits": [],
+        "staged": true
+      },
+      "goal": [
+        -126,
+        -104
+      ],
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "gate1": {
+      "page": "play",
+      "mode": "驾驶",
+      "x": -126.59721374511719,
+      "z": -99.94934844970703,
+      "speed": 19.422606608915505,
+      "view": 3.165592653589793,
+      "car": 1,
+      "device": "keyboard",
+      "gas": 1,
+      "scan": false,
+      "quest": "通过商场西侧　2 / 3　26 s",
+      "toast": "过门　1 / 3　2.57 s",
+      "active": {
+        "id": "sprint",
+        "i": 1,
+        "time": 2.7666000000000035,
+        "last": [
+          -126.59721374511719,
+          -99.94934844970703
+        ],
+        "splits": [
+          2.567
+        ]
+      },
+      "goal": [
+        -127,
+        -50
+      ],
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "finish": {
+      "page": "custom",
+      "mode": "驾驶",
+      "x": -127.795166015625,
+      "z": 9.092916488647461,
+      "speed": 16.285967825107054,
+      "view": 3.0543177329820264,
+      "car": 1,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "冲过终点　3 / 3　21 s",
+      "toast": "",
+      "coins": 240,
+      "heading": 3.0581926797423393
+    },
+    "result": [
+      "任务完成 · 金牌",
+      "黄兴中路 · 短程计时\n\n用时 7.250 s　·　最佳 7.250 s　新纪录！\n\n过门累计　2.567 · 4.850 · 7.250 s\n本次 +240 元　 ·　 余额 240 元\n\n继续探索再接一单←　返回"
+    ],
+    "end": [
+      {
+        "page": "custom",
+        "mode": "驾驶",
+        "x": -127.795166015625,
+        "z": 9.092916488647461,
+        "speed": 16.285967825107054,
+        "view": 3.0543177329820264,
+        "car": 1,
+        "device": "keyboard",
+        "gas": 0,
+        "scan": false,
+        "quest": "损伤 17%　·　J　维修",
+        "toast": "",
+        "coins": 240,
+        "heading": 3.0581926797423393
+      },
+      []
+    ]
+  }
+}

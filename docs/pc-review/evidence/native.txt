@@ -1,0 +1,3 @@
+PASS rapid press and release ["pad","play","",0,false,{"throttle":0,"turn":0,"rx":0,"ry":0,"brake":false,"service":false,"sprint":false},true,false]
+PASS controller boarding and graphics menu
+PASS scripted XInput ["pad","home","play",0,false,{"throttle":0,"turn":0,"rx":0,"ry":0,"brake":false,"service":false,"sprint":false},true,false] []

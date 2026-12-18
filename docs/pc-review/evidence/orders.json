@@ -1,0 +1,220 @@
+{
+  "version": "158.0.8127.37",
+  "test": "orders",
+  "errors": [],
+  "data": {
+    "config": [
+      "WebGPU",
+      {
+        "profile": "桌面",
+        "css": [
+          1600,
+          900
+        ],
+        "dpr": 1,
+        "buffer": [
+          1600,
+          900
+        ],
+        "requestedScale": 1,
+        "sceneTarget": [
+          1600,
+          900
+        ],
+        "aoSamples": 8,
+        "mirrorScale": 0.5,
+        "aoTarget": [
+          800,
+          450
+        ],
+        "dynamicFactor": 1,
+        "texture": [
+          1024,
+          1024
+        ],
+        "device": "GPUDevice",
+        "adapter": "nvidia blackwell",
+        "maxDimension": 8192,
+        "source": "KTX2",
+        "format": 36492,
+        "mips": 11,
+        "anisotropy": 8,
+        "aa": "FXAA",
+        "sharp": 0
+      },
+      {
+        "hour": 17.52,
+        "cycle": 0,
+        "rain": 0,
+        "wet": 0.74,
+        "cloud": 0.49,
+        "haze": 0.76,
+        "exposure": 0.94,
+        "light": 1,
+        "night": 1,
+        "bloom": 0.21,
+        "ao": 0.69,
+        "reflection": 0.78,
+        "shadow": 1,
+        "fov": 60,
+        "detail": 38,
+        "pixelMode": 3,
+        "aa": 1,
+        "filtering": 8,
+        "sharp": 0,
+        "scale": 1,
+        "distance": 465,
+        "traffic": 26,
+        "crowd": 54,
+        "quality": 2
+      },
+      19
+    ],
+    "firstOffer": "街区配送 · 湘绣小件　+96 元",
+    "moved": {
+      "page": "play",
+      "mode": "驾驶",
+      "x": -127.0424575805664,
+      "z": -81.40174102783203,
+      "speed": 2.196951761548956e-19,
+      "view": 3.165592654315458,
+      "car": 1,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "",
+      "toast": "",
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "accepted": {
+      "page": "play",
+      "mode": "驾驶",
+      "x": -127.0424575805664,
+      "z": -81.40174102783203,
+      "speed": -5.52297438327209e-21,
+      "view": 3.165592654315458,
+      "car": 1,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "取货装车　1 / 2　E　停车互动",
+      "toast": "",
+      "active": {
+        "id": "endless-order",
+        "i": 0,
+        "time": 0.31589999999999974,
+        "job": {
+          "id": "endless-order",
+          "name": "街区配送 · 湘绣小件",
+          "reward": 96,
+          "steps": [
+            [
+              -125.9,
+              -129,
+              "取货装车"
+            ],
+            [
+              -258.8,
+              421.4,
+              "交付给人民西路辅路的客人"
+            ]
+          ]
+        }
+      },
+      "goal": [
+        -125.9,
+        -129
+      ],
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "pickup": {
+      "page": "play",
+      "mode": "驾驶",
+      "x": -127.0424575805664,
+      "z": -81.40174102783203,
+      "speed": -5.150298590814023e-23,
+      "view": 3.165592654315458,
+      "car": 1,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "取货装车　1 / 2　E　停车互动",
+      "toast": "在目标 7 米内停稳，再互动",
+      "active": {
+        "id": "endless-order",
+        "i": 0,
+        "time": 0.8160000000000002,
+        "job": {
+          "id": "endless-order",
+          "name": "街区配送 · 湘绣小件",
+          "reward": 96,
+          "steps": [
+            [
+              -125.9,
+              -129,
+              "取货装车"
+            ],
+            [
+              -258.8,
+              421.4,
+              "交付给人民西路辅路的客人"
+            ]
+          ]
+        }
+      },
+      "goal": [
+        -125.9,
+        -129
+      ],
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "end": [
+      {
+        "page": "play",
+        "mode": "驾驶",
+        "x": -127.0424575805664,
+        "z": -81.40174102783203,
+        "speed": 2.0402982490083182e-23,
+        "view": 3.165592654315458,
+        "car": 1,
+        "device": "keyboard",
+        "gas": 0,
+        "scan": false,
+        "quest": "取货装车　1 / 2　E　停车互动",
+        "toast": "在目标 7 米内停稳，再互动",
+        "active": {
+          "id": "endless-order",
+          "i": 0,
+          "time": 0.8326000000000006,
+          "job": {
+            "id": "endless-order",
+            "name": "街区配送 · 湘绣小件",
+            "reward": 96,
+            "steps": [
+              [
+                -125.9,
+                -129,
+                "取货装车"
+              ],
+              [
+                -258.8,
+                421.4,
+                "交付给人民西路辅路的客人"
+              ]
+            ]
+          }
+        },
+        "goal": [
+          -125.9,
+          -129
+        ],
+        "coins": 0,
+        "heading": 3.1655926543154598
+      },
+      []
+    ]
+  }
+}

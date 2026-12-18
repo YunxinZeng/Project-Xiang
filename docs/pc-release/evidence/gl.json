@@ -1,0 +1,348 @@
+{
+  "version": "158.0.8127.37",
+  "test": "gl",
+  "errors": [],
+  "data": {
+    "config": [
+      "WebGL2",
+      {
+        "profile": "桌面",
+        "css": [
+          1600,
+          900
+        ],
+        "dpr": 1,
+        "buffer": [
+          1600,
+          900
+        ],
+        "requestedScale": 1,
+        "sceneTarget": [
+          1600,
+          900
+        ],
+        "aoSamples": 8,
+        "mirrorScale": 0.5,
+        "aoTarget": [
+          800,
+          450
+        ],
+        "dynamicFactor": 1,
+        "texture": [
+          1024,
+          1024
+        ],
+        "device": "WebGL 2",
+        "adapter": "不可用",
+        "maxDimension": null,
+        "source": "KTX2",
+        "format": 36492,
+        "mips": 11,
+        "anisotropy": 8,
+        "aa": "FXAA",
+        "sharp": 0
+      },
+      {
+        "hour": 17.52,
+        "cycle": 0,
+        "rain": 0,
+        "wet": 0.74,
+        "cloud": 0.49,
+        "haze": 0.76,
+        "exposure": 0.94,
+        "light": 1,
+        "night": 1,
+        "bloom": 0.21,
+        "ao": 0.69,
+        "reflection": 0.78,
+        "shadow": 1,
+        "fov": 60,
+        "detail": 38,
+        "pixelMode": 3,
+        "aa": 1,
+        "filtering": 8,
+        "sharp": 0,
+        "scale": 1,
+        "distance": 465,
+        "traffic": 26,
+        "crowd": 54,
+        "quality": 2
+      },
+      19
+    ],
+    "parked": [
+      [
+        313,
+        73.2
+      ],
+      [
+        1511,
+        78.84
+      ],
+      [
+        1912,
+        78.84
+      ],
+      [
+        2162,
+        78.84
+      ],
+      [
+        2608,
+        78.84
+      ],
+      [
+        3108,
+        78.84
+      ],
+      [
+        3509,
+        78.84
+      ],
+      [
+        10009,
+        78.84
+      ]
+    ],
+    "cockpit": {
+      "page": "play",
+      "mode": "驾驶",
+      "x": -125.9000015258789,
+      "z": -129,
+      "speed": 0,
+      "view": 3.1655926543154598,
+      "car": 3,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "",
+      "toast": "驾驶舱",
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "cockpit-look": [
+      [
+        308,
+        73.21
+      ],
+      [
+        1510,
+        78.84
+      ],
+      [
+        1909,
+        78.84
+      ],
+      [
+        2160,
+        78.84
+      ],
+      [
+        2609,
+        78.84
+      ],
+      [
+        3109,
+        78.84
+      ],
+      [
+        3510,
+        78.84
+      ],
+      [
+        10010,
+        78.84
+      ]
+    ],
+    "foot": [
+      [
+        326,
+        39.49
+      ],
+      [
+        1514,
+        78.84
+      ],
+      [
+        1914,
+        78.84
+      ],
+      [
+        2150,
+        78.84
+      ],
+      [
+        2600,
+        78.84
+      ],
+      [
+        3100,
+        78.84
+      ],
+      [
+        3501,
+        78.84
+      ],
+      [
+        10012,
+        78.84
+      ]
+    ],
+    "unlocked": {
+      "page": "play",
+      "mode": "骑行",
+      "x": -135,
+      "z": -126,
+      "speed": 0,
+      "view": 3.141592653589793,
+      "car": 3,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "共享电动车　·　0 km/h　F　停稳还车",
+      "toast": "已解锁 CS01　·　还车请先停稳",
+      "coins": 0,
+      "heading": 3.141592653589793
+    },
+    "scooter-look": [
+      [
+        317,
+        73.21
+      ],
+      [
+        1515,
+        78.84
+      ],
+      [
+        1916,
+        78.84
+      ],
+      [
+        2164,
+        78.84
+      ],
+      [
+        2617,
+        78.84
+      ],
+      [
+        3116,
+        78.84
+      ],
+      [
+        3515,
+        78.84
+      ],
+      [
+        10015,
+        78.84
+      ]
+    ],
+    "riderQ": {
+      "page": "play",
+      "mode": "骑行",
+      "x": -135,
+      "z": -126,
+      "speed": 0,
+      "view": 3.141592653589793,
+      "car": 3,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "共享电动车　·　0 km/h　F　停稳还车",
+      "toast": "远景",
+      "coins": 0,
+      "heading": 3.141592653589793
+    },
+    "preReturn": {
+      "page": "play",
+      "mode": "骑行",
+      "x": -135,
+      "z": -111.35993194580078,
+      "speed": 3.555932775269093e-46,
+      "view": 3.141592653589793,
+      "car": 3,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "共享电动车　·　0 km/h　F　停稳还车",
+      "toast": "",
+      "coins": 0,
+      "heading": 3.141592653589793
+    },
+    "postReturn": {
+      "page": "play",
+      "mode": "步行",
+      "x": -133.22000122070312,
+      "z": -111.35993194580078,
+      "speed": 0,
+      "view": 3.141592653589793,
+      "car": 3,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": true,
+      "quest": "E　扫码骑行",
+      "toast": "已还车　·　CS01 停在身旁，可再次扫码",
+      "coins": 0,
+      "heading": 3.141592653589793
+    },
+    "interactAgain": {
+      "page": "custom",
+      "mode": "步行",
+      "x": -133.22000122070312,
+      "z": -111.35993194580078,
+      "speed": 0,
+      "view": 3.141592653589793,
+      "car": 3,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": true,
+      "quest": "E　扫码骑行",
+      "toast": "",
+      "coins": 0,
+      "heading": 3.141592653589793
+    },
+    "parkedBike": {
+      "at": [
+        -135,
+        -111.35993194580078
+      ],
+      "yaw": 3.141592653589793
+    },
+    "backToCar": {
+      "page": "play",
+      "mode": "驾驶",
+      "x": -125.9000015258789,
+      "z": -129,
+      "speed": 0,
+      "view": 3.165592653589793,
+      "car": 3,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "",
+      "toast": "已返回黄兴中路",
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "end": [
+      {
+        "page": "play",
+        "mode": "驾驶",
+        "x": -125.9000015258789,
+        "z": -129,
+        "speed": 0,
+        "view": 3.165592653589793,
+        "car": 3,
+        "device": "keyboard",
+        "gas": 0,
+        "scan": false,
+        "quest": "",
+        "toast": "已返回黄兴中路",
+        "coins": 0,
+        "heading": 3.1655926543154598
+      },
+      []
+    ]
+  }
+}

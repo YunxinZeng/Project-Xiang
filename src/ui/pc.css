@@ -1,0 +1,469 @@
+.pc {
+  --mint: #64efee;
+  --signal: #ff5963;
+  --gold: #fcee32;
+  --cut: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%);
+}
+.pc #padStudio {
+  position: fixed;
+  inset: 0;
+  z-index: 12;
+}
+.pc:is([data-page='gamepad'], [data-page='camera']) #padHint,
+.pc:has(#arrival) #padHint {
+  display: none !important;
+}
+.pc[data-page='home'] #shell {
+  background:
+    linear-gradient(90deg, #050715fa 0%, #0b0819ed 16%, #16081abb 30%, #130a1b33 46%, transparent 64%),
+    linear-gradient(0deg, #070612 0%, transparent 30%, transparent 78%, #0f0819ac),
+    url(./pc-cover.jpg) center/cover;
+  color: #fff;
+}
+.pc #shell:before,
+.pc #arrival:after {
+  content: '';
+  position: fixed;
+  pointer-events: none;
+  inset: 0;
+  background: repeating-linear-gradient(#0001 0 1px, transparent 1px 4px);
+}
+.pc[data-page='home'] #shell .rail {
+  width: 95%;
+  margin-left: 5%;
+  height: auto;
+  min-height: 100%;
+  gap: 0;
+  padding: 4vh 0 0;
+  justify-content: flex-start;
+}
+.pc[data-page='home'] #shell .word {
+  font: italic 800 clamp(16px, 1.42vw, 24px) Arial;
+  letter-spacing: 3px;
+  color: var(--signal);
+  gap: 14px;
+}
+.pc[data-page='home'] #shell .word b {
+  color: #fee8ec;
+}
+.pc[data-page='home'] #shell .word svg {
+  color: var(--signal);
+  height: 2em;
+}
+.pc[data-page='home'] #shell .folio {
+  margin: 0;
+  position: absolute;
+  right: 14%;
+  top: 5.5vh;
+  color: #ffcacc;
+  letter-spacing: 2px;
+  font: clamp(11px, 1vw, 16px) Consolas;
+}
+.pc[data-page='home'] #shell #title {
+  font: italic 1000 min(7.1vw, 13vh)/1.14 'Microsoft YaHei';
+  letter-spacing: -0.06em;
+  margin: 8vh 0 0;
+  color: var(--gold);
+  transform: skewX(-6deg);
+  text-shadow:
+    3px 4px #ed3252,
+    -2px -2px #29cdf2;
+  -webkit-text-stroke: 2px;
+  width: max-content;
+}
+.pc[data-page='home'] #shell #title:after {
+  content: 'CHANGSHA　　　 ◢';
+  display: block;
+  font: italic bold min(1.26vw, 2.5vh) Arial;
+  letter-spacing: 0.42em;
+  color: var(--mint);
+  text-shadow: none;
+  -webkit-text-stroke: 0;
+  margin: 1.7vh 0 0 1vw;
+}
+.pc[data-page='home'] #shell #menuBody {
+  display: block;
+  margin: 6vh 0 0;
+  padding: 0;
+  overflow: visible;
+  max-height: none;
+  width: 95%;
+}
+.primaryMenu {
+  display: grid;
+  width: min(30vw, 47vh);
+  gap: 0.45vh;
+}
+.pc #shell .primaryMenu button {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  height: 6.3vh;
+  min-height: 32px;
+  padding: 0 1.5vw;
+  gap: 1vw;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  letter-spacing: 3px;
+  font: 700 min(1.72vw, 3.2vh) 'Microsoft YaHei UI';
+  color: var(--mint);
+  background: none;
+  clip-path: var(--cut);
+}
+.pc #shell .primaryMenu button:before {
+  content: '';
+  display: block;
+  width: 4px;
+  height: 1em;
+  background: #4099a6;
+}
+.pc #shell .primaryMenu button em {
+  margin-left: auto;
+  font: normal min(1vw, 1.7vh) Consolas;
+  letter-spacing: 2px;
+  opacity: 0.72;
+}
+.pc #shell .primaryMenu :is(button:hover, button:focus),
+.pc[data-page='home'] #shell:not(:has(button:focus, button:hover)) #play {
+  background: var(--gold);
+  color: #110919;
+  box-shadow: inset 6px 0 var(--mint);
+  outline: none;
+}
+.pc #shell .primaryMenu :is(button:hover, button:focus) em,
+.pc[data-page='home'] #shell:not(:has(button:focus, button:hover)) #play em {
+  font-size: 0;
+  background: repeating-linear-gradient(105deg, #150c13 0 2px, transparent 2px 5px);
+  height: 1.4vh;
+  width: 3vw;
+}
+.pc #shell .pcLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7vw;
+  align-items: center;
+  border-top: 1px solid #eb535c85;
+  margin-top: 9vh;
+  padding-top: 1.7vh;
+}
+.pc #shell .pcLinks button {
+  background: #100d19a0;
+  color: #ffb1b7;
+  border: none;
+  padding: 0.6vh 0.52vw;
+  font: 500 clamp(11px, 1.06vw, 20px) 'Microsoft YaHei UI';
+  border-radius: 0;
+  min-height: 25px;
+  width: auto;
+}
+.pc #shell .pcLinks button:is(:hover, :focus) {
+  color: var(--gold);
+  outline: 1px solid;
+}
+.pc[data-page='home'] #shell #meta {
+  position: absolute;
+  right: 5%;
+  bottom: 21vh;
+  line-height: 1.8;
+  font: 500 1.12vw 'Microsoft YaHei UI';
+  text-align: right;
+  text-shadow: 0 1px 6px #000;
+  color: var(--mint);
+  padding: 0 1vw 0 0;
+  border-right: 4px solid var(--signal);
+}
+.pc[data-page='home'] #shell #meta:after {
+  content: '浮光 RS';
+  display: block;
+  font: 700 2vw 'Microsoft YaHei UI';
+  color: #fff;
+  letter-spacing: 3px;
+}
+.pc #shell .corner {
+  top: 4vh;
+  right: 5%;
+}
+.pc #shell #fullbtn {
+  border: 1px solid #cd515f;
+  color: #ff999d;
+  background: #260d18b8;
+  border-radius: 0;
+}
+.pc #shell:not([hidden]):not(:has(.primaryMenu)) {
+  background:
+    linear-gradient(120deg, #240c18e8, #090b17ed),
+    url(./pc-cover.jpg) center/cover;
+}
+.pc #shell:not(:has(.primaryMenu)) h1,
+.pc #shell .word b,
+.pc #shell #meta {
+  color: var(--signal);
+}
+.pc #shell:not(:has(.primaryMenu)) :is(button, select),
+.pc #panel :is(button, select),
+.pc #routes button {
+  border-radius: 0;
+  border: 1px solid #9a4252;
+  color: #ffa1a5;
+  background: #32132399;
+  clip-path: var(--cut);
+}
+.pc #shell:not(:has(.primaryMenu)) :is(button, select):is(:focus, :hover),
+.pc #shell aside [aria-current] {
+  color: #120914;
+  background: var(--gold);
+  outline: none;
+}
+.pc #shell #menuBody :is(.settings, .pref, .row) {
+  border-radius: 0;
+  border-color: #773044;
+  background-color: #110f1b7d;
+}
+.pc #shell .settings input {
+  accent-color: var(--mint);
+}
+.pc #shell .row output {
+  color: var(--mint);
+}
+.pc #arrival {
+  position: fixed;
+  z-index: 45;
+  inset: 0;
+  background: #0b0a11;
+  pointer-events: none;
+  color: #6af8f9;
+  font: 1vw Consolas;
+}
+.pc #arrival video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.pc #arrival div {
+  position: absolute;
+  bottom: 11%;
+  left: 6%;
+  padding: 1vh 7vw 1vh 1.6vw;
+  border-left: 5px solid var(--signal);
+  background: linear-gradient(90deg, #080618c9, transparent);
+  animation: arrival-title 5s both;
+}
+.pc #arrival strong {
+  display: block;
+  color: white;
+  font: 700 3vw 'Microsoft YaHei UI';
+  letter-spacing: 6px;
+  margin: 8px 0;
+}
+.pc #arrival small {
+  color: #ffa0aa;
+  letter-spacing: 4px;
+}
+.pc #arrival button {
+  position: absolute;
+  bottom: 5%;
+  right: 4%;
+  pointer-events: auto;
+  border-radius: 0;
+  border-color: var(--signal);
+  background: #090619ba;
+  color: var(--mint);
+}
+@keyframes arrival-title {
+  0%,
+  12%,
+  100% {
+    opacity: 0;
+    translate: -8%;
+  }
+  22%,
+  84% {
+    opacity: 1;
+    translate: 0;
+  }
+}
+.pc:not([data-device='touch']) #ui .dash {
+  left: auto;
+  right: 4%;
+  bottom: 6%;
+  transform: none;
+  color: var(--mint);
+  width: auto;
+}
+.pc:not([data-device='touch']) #ui .dash #speed {
+  font:
+    italic 800 clamp(54px, 8vh, 96px)/1 Bahnschrift,
+    Arial;
+  color: var(--mint);
+}
+.pc:not([data-device='touch']) #ui .dash #gear {
+  border: 2px solid var(--signal);
+  color: #ff8087;
+  border-radius: 0;
+  background: #150618a0;
+}
+.pc:not([data-device='touch']) #ui #keys {
+  left: 4%;
+  right: auto;
+  bottom: 6%;
+  transform: none;
+  flex-wrap: wrap;
+  flex-direction: row;
+  max-width: 64vw;
+}
+.pc:not([data-device='touch']) #ui #keys span {
+  border-radius: 0;
+  background: #090a19c2;
+  color: #f2d7dd;
+  height: 34px;
+}
+.pc #ui :is(.navline, .radar, header button, #quest:not(:empty), #panel, #routes) {
+  border-radius: 0;
+  border: 1px solid #b34a57;
+  background: #100a1add;
+  color: var(--mint);
+}
+.pc #ui #quest:not(:empty) {
+  border-left: 4px solid var(--gold);
+  color: var(--gold);
+}
+.pc #districtScan {
+  position: fixed;
+  left: 4%;
+  top: 37%;
+  padding: 24px 32px 25px 23px;
+  width: min(400px, 36vw);
+  background: linear-gradient(135deg, #2c1022f7, #080e1af5);
+  border-top: 2px solid var(--signal);
+  border-left: 4px solid var(--signal);
+  clip-path: var(--cut);
+  z-index: 6;
+  color: var(--mint);
+  font: 17px 'Microsoft YaHei UI';
+  pointer-events: none;
+}
+.pc #districtScan small {
+  color: var(--signal);
+  letter-spacing: 3px;
+}
+.pc #districtScan strong {
+  display: block;
+  color: white;
+  font-size: 26px;
+  margin: 16px 0 8px;
+}
+.pc #districtScan b {
+  color: var(--gold);
+  font-size: 15px;
+  display: block;
+  margin-top: 14px;
+}
+.pc #districtScan p:empty {
+  display: none;
+}
+.pc[data-page='phone'] #phone:not(:has(.viewfinder)) {
+  justify-content: flex-start;
+  padding: 0 5vw;
+  background: linear-gradient(90deg, #090515cc, transparent 80%);
+  backdrop-filter: blur(3px);
+}
+.pc #phone:not(:has(.viewfinder)) .device {
+  border: 1px solid #994252;
+  border-top: 3px solid var(--signal);
+  border-left: 4px solid var(--signal);
+  border-radius: 0;
+  outline: none;
+  clip-path: var(--cut);
+  background: linear-gradient(165deg, #2c1023fa, #080d1af7 65%, #1e0c1ffa);
+  width: min(30vw, 49vh);
+  min-width: 325px;
+  height: min(84vh, 825px);
+  padding: 2vh 1.45vw;
+}
+.pc #phone:not(:has(.viewfinder)) .device .signal {
+  color: var(--signal);
+  font-size: 16px;
+  border-bottom: 1px solid #7c3244;
+}
+.pc #phone .device .time {
+  color: var(--signal);
+  font-size: 4vh;
+  margin: 1vh 0;
+}
+.pc #phone .apps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.65vh;
+}
+.pc #phone .apps button {
+  background: #84243820;
+  border: 0;
+  clip-path: var(--cut);
+  color: #f5dfe6;
+  min-height: 9.3vh;
+  border-radius: 0;
+}
+.pc #phone .apps button svg {
+  background: none;
+  box-shadow: none;
+  color: var(--mint);
+  border-radius: 0;
+  width: 4.7vh;
+  height: 4.7vh;
+  padding: 0.35vh;
+}
+.pc #phone .apps button:is(:hover, :focus) {
+  background: var(--gold);
+  color: #190a12;
+}
+.pc #phone .apps button:is(:hover, :focus) svg {
+  color: #190a12;
+}
+.pc #phone .device :is(.dock, footer) {
+  border-radius: 0;
+  border-top: 1px solid #953948;
+  background: transparent;
+}
+.pc #phone .device footer button {
+  color: var(--mint);
+}
+.pc #shell .toolRing {
+  position: relative;
+  width: 350px;
+  height: 326px;
+  margin: 0 auto;
+  display: block;
+  background: radial-gradient(
+    circle,
+    #fc435514 0 27%,
+    #79212f82 27.4% 28%,
+    transparent 28.3% 50%,
+    #f85f6745 50.1% 51%,
+    transparent 51.2%
+  );
+}
+.pc #shell .toolRing:before {
+  content: '选择工具';
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--mint);
+  letter-spacing: 0.18em;
+}
+.pc #shell .toolRing:has(:focus):before {
+  content: '确认使用';
+  color: var(--gold);
+}
+.pc #shell .toolRing button {
+  position: absolute;
+  top: calc(50% - 22px);
+  left: calc(50% - 50px);
+  width: 100px;
+  height: 44px;
+  transform: rotate(calc(var(--i) * 60deg)) translateY(-112px) rotate(calc(var(--i) * -60deg));
+}
+.pc #shell:has(.toolRing) .rail {
+  margin: auto;
+}

@@ -1,0 +1,20 @@
+name: 运行异常
+description: 操作、碰撞、音频、任务或性能异常
+body:
+  - type: textarea
+    id: env
+    attributes:
+      label: 版本、浏览器、渲染后端、分辨率和档位
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 起点、行驶方向、操作步骤、预期与实际现象
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: 已脱敏的日志、帧时间或截图
+      description: 请省略私人路径、账号、照片位置与设备序列号。

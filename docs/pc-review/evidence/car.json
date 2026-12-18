@@ -1,0 +1,325 @@
+{
+  "version": "158.0.8127.37",
+  "test": "car",
+  "errors": [],
+  "data": {
+    "config": [
+      "WebGPU",
+      {
+        "profile": "桌面",
+        "css": [
+          1600,
+          900
+        ],
+        "dpr": 1,
+        "buffer": [
+          1600,
+          900
+        ],
+        "requestedScale": 1,
+        "sceneTarget": [
+          1600,
+          900
+        ],
+        "aoSamples": 8,
+        "mirrorScale": 0.5,
+        "aoTarget": [
+          800,
+          450
+        ],
+        "dynamicFactor": 1,
+        "texture": [
+          1024,
+          1024
+        ],
+        "device": "GPUDevice",
+        "adapter": "nvidia blackwell",
+        "maxDimension": 8192,
+        "source": "KTX2",
+        "format": 36492,
+        "mips": 11,
+        "anisotropy": 8,
+        "aa": "FXAA",
+        "sharp": 0
+      },
+      {
+        "hour": 17.52,
+        "cycle": 0,
+        "rain": 0,
+        "wet": 0.74,
+        "cloud": 0.49,
+        "haze": 0.76,
+        "exposure": 0.94,
+        "light": 1,
+        "night": 1,
+        "bloom": 0.21,
+        "ao": 0.69,
+        "reflection": 0.78,
+        "shadow": 1,
+        "fov": 60,
+        "detail": 38,
+        "pixelMode": 3,
+        "aa": 1,
+        "filtering": 8,
+        "sharp": 0,
+        "scale": 1,
+        "distance": 465,
+        "traffic": 26,
+        "crowd": 54,
+        "quality": 2
+      },
+      19
+    ],
+    "parked": [
+      [
+        316,
+        73.21
+      ],
+      [
+        1501,
+        78.84
+      ],
+      [
+        1915,
+        78.84
+      ],
+      [
+        2150,
+        28.52
+      ],
+      [
+        2617,
+        1.65
+      ],
+      [
+        3121,
+        0.08
+      ],
+      [
+        3500,
+        0.01
+      ]
+    ],
+    "cockpit": {
+      "page": "play",
+      "mode": "驾驶",
+      "x": -125.9000015258789,
+      "z": -129,
+      "speed": 0,
+      "view": 3.1655926543154664,
+      "car": 3,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "",
+      "toast": "驾驶舱",
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "cockpit-look": [
+      [
+        311,
+        73.2
+      ],
+      [
+        1516,
+        78.84
+      ],
+      [
+        1916,
+        78.84
+      ],
+      [
+        2164,
+        9.04
+      ],
+      [
+        2611,
+        0.03
+      ],
+      [
+        3111,
+        0
+      ],
+      [
+        3511,
+        0
+      ]
+    ],
+    "foot": [
+      [
+        303,
+        73.21
+      ],
+      [
+        1505,
+        78.84
+      ],
+      [
+        1905,
+        78.84
+      ],
+      [
+        2153,
+        78.84
+      ],
+      [
+        2602,
+        78.84
+      ],
+      [
+        3103,
+        78.84
+      ],
+      [
+        3502,
+        78.84
+      ]
+    ],
+    "unlocked": {
+      "page": "play",
+      "mode": "骑行",
+      "x": -135,
+      "z": -126,
+      "speed": 0,
+      "view": 3.1655926542293393,
+      "car": 3,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "共享电动车　·　0 km/h　F　停稳还车",
+      "toast": "已解锁 CS01　·　还车请先停稳",
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "scooter-look": [
+      [
+        309,
+        73.21
+      ],
+      [
+        1510,
+        78.84
+      ],
+      [
+        1909,
+        78.84
+      ],
+      [
+        2160,
+        25.79
+      ],
+      [
+        2609,
+        1.66
+      ],
+      [
+        3110,
+        0.08
+      ],
+      [
+        3513,
+        0.01
+      ]
+    ],
+    "riderQ": {
+      "page": "play",
+      "mode": "骑行",
+      "x": -135,
+      "z": -126,
+      "speed": 0,
+      "view": 3.1655926543154944,
+      "car": 1,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "共享电动车　·　0 km/h　F　停稳还车",
+      "toast": "中景",
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "preReturn": {
+      "page": "play",
+      "mode": "骑行",
+      "x": -135.35760498046875,
+      "z": -111.1389389038086,
+      "speed": -2.103885105375118e-19,
+      "view": 3.16559265431546,
+      "car": 1,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "共享电动车　·　0 km/h　F　停稳还车",
+      "toast": "请先停稳并还车",
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "postReturn": {
+      "page": "play",
+      "mode": "步行",
+      "x": -133.578125,
+      "z": -111.09622192382812,
+      "speed": 0,
+      "view": 3.1655926543154598,
+      "car": 1,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "",
+      "toast": "已还车　·　车辆调回租车点",
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "interactAgain": {
+      "page": "play",
+      "mode": "步行",
+      "x": -133.578125,
+      "z": -111.09622192382812,
+      "speed": 0,
+      "view": 3.1655926543154598,
+      "car": 1,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "",
+      "toast": "靠近地标打卡，或步行靠近行人问路",
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "backToCar": {
+      "page": "play",
+      "mode": "驾驶",
+      "x": -125.9000015258789,
+      "z": -129,
+      "speed": 0,
+      "view": 3.165592654101483,
+      "car": 1,
+      "device": "keyboard",
+      "gas": 0,
+      "scan": false,
+      "quest": "",
+      "toast": "已返回黄兴中路",
+      "coins": 0,
+      "heading": 3.1655926543154598
+    },
+    "end": [
+      {
+        "page": "play",
+        "mode": "驾驶",
+        "x": -125.9000015258789,
+        "z": -129,
+        "speed": 0,
+        "view": 3.165592654122089,
+        "car": 1,
+        "device": "keyboard",
+        "gas": 0,
+        "scan": false,
+        "quest": "",
+        "toast": "已返回黄兴中路",
+        "coins": 0,
+        "heading": 3.1655926543154598
+      },
+      []
+    ]
+  }
+}

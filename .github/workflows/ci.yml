@@ -1,0 +1,45 @@
+name: Xiang CI
+on:
+  pull_request:
+  push:
+    branches: [main, 'codex/**', 'feature/**', 'fix/**']
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 26
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run map && git diff --exit-code -- public/xiang.json
+      - run: npm run validate && npm test
+      - run: npm run build
+      - name: Chrome WebGL 2 smoke
+        run: node tools/play.mjs --gl
+        env:
+          XIANG_SOFTWARE: "1"
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 26
+          cache: npm
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: npm ci && npm run build && npx cap sync android
+      - run: bash android/gradlew -p android assembleDebug --console=plain

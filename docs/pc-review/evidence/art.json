@@ -1,0 +1,269 @@
+{
+  "version": "158.0.8127.37",
+  "test": "art",
+  "errors": [],
+  "data": {
+    "config": [
+      "WebGPU",
+      {
+        "profile": "桌面",
+        "css": [
+          1600,
+          900
+        ],
+        "dpr": 1,
+        "buffer": [
+          1600,
+          900
+        ],
+        "requestedScale": 1,
+        "sceneTarget": [
+          1600,
+          900
+        ],
+        "aoSamples": 8,
+        "mirrorScale": 0.72,
+        "aoTarget": [
+          800,
+          450
+        ],
+        "dynamicFactor": 1,
+        "texture": [
+          1024,
+          1024
+        ],
+        "device": "GPUDevice",
+        "adapter": "nvidia blackwell",
+        "maxDimension": 8192,
+        "source": "KTX2",
+        "format": 36492,
+        "mips": 11,
+        "anisotropy": 16,
+        "aa": "FXAA",
+        "sharp": 0
+      },
+      {
+        "hour": 17.52,
+        "cycle": 0,
+        "rain": 0,
+        "wet": 0.74,
+        "cloud": 0.49,
+        "haze": 0.76,
+        "exposure": 0.94,
+        "light": 1,
+        "night": 1,
+        "bloom": 0.21,
+        "ao": 0.69,
+        "reflection": 0.78,
+        "shadow": 1,
+        "fov": 60,
+        "detail": 38,
+        "pixelMode": 3,
+        "aa": 1,
+        "filtering": 8,
+        "sharp": 0,
+        "scale": 1,
+        "distance": 465,
+        "traffic": 26,
+        "crowd": 54,
+        "quality": 2
+      },
+      19
+    ],
+    "ifs": {
+      "pose": [
+        -127,
+        2.1,
+        67,
+        50,
+        20,
+        55,
+        11,
+        0.08
+      ],
+      "people": 54,
+      "within25": 6,
+      "enhanced": 0,
+      "errors": []
+    },
+    "west": {
+      "pose": [
+        -123,
+        1.7,
+        -44,
+        90,
+        18,
+        63,
+        17.5,
+        0.74
+      ],
+      "people": 54,
+      "within25": 4,
+      "enhanced": 0,
+      "errors": []
+    },
+    "hx": {
+      "pose": [
+        -109.2,
+        23,
+        54,
+        188,
+        -23,
+        47,
+        20,
+        0.65
+      ],
+      "people": 54,
+      "within25": 11,
+      "enhanced": 3,
+      "errors": []
+    },
+    "hxStreet": {
+      "pose": [
+        -112,
+        1.65,
+        98,
+        187,
+        3,
+        57,
+        20,
+        0.65
+      ],
+      "people": 54,
+      "within25": 8,
+      "enhanced": 1,
+      "errors": []
+    },
+    "hxPlaza": {
+      "pose": [
+        -124,
+        5.5,
+        210,
+        181,
+        -4,
+        58,
+        20,
+        0.65
+      ],
+      "people": 54,
+      "within25": 1,
+      "enhanced": 0,
+      "errors": []
+    },
+    "tree": {
+      "pose": [
+        -129,
+        1.7,
+        -122,
+        216,
+        18,
+        58,
+        11,
+        0.12
+      ],
+      "people": 54,
+      "within25": 4,
+      "enhanced": 0,
+      "errors": []
+    },
+    "tower": {
+      "pose": [
+        -330,
+        196,
+        516,
+        42,
+        -7,
+        54,
+        17.6,
+        0.74
+      ],
+      "people": 54,
+      "within25": 0,
+      "enhanced": 0,
+      "errors": []
+    },
+    "eye": {
+      "pose": [
+        -109,
+        1.65,
+        66,
+        180,
+        9,
+        60,
+        11.4,
+        0.15
+      ],
+      "people": 54,
+      "within25": 9,
+      "enhanced": 3,
+      "errors": []
+    },
+    "south": {
+      "pose": [
+        -37,
+        2.2,
+        61,
+        310,
+        20,
+        63,
+        12,
+        0.12
+      ],
+      "people": 54,
+      "within25": 5,
+      "enhanced": 3,
+      "errors": []
+    },
+    "people": {
+      "pose": [
+        -137,
+        1.6,
+        -116,
+        187,
+        0,
+        42,
+        15.6,
+        0.43
+      ],
+      "people": 54,
+      "within25": 5,
+      "enhanced": 1,
+      "errors": []
+    },
+    "avenue": {
+      "pose": [
+        -121,
+        16,
+        -8,
+        180,
+        -11,
+        46,
+        18.1,
+        0.64
+      ],
+      "people": 54,
+      "within25": 3,
+      "enhanced": 0,
+      "errors": []
+    },
+    "end": [
+      {
+        "page": "play",
+        "mode": "驾驶",
+        "x": -125.9000015258789,
+        "z": -129,
+        "speed": 0,
+        "view": 3.165592654277431,
+        "car": 1,
+        "device": "keyboard",
+        "gas": 0,
+        "scan": false,
+        "quest": "",
+        "toast": "",
+        "coins": 0,
+        "heading": 3.1655926543154598
+      },
+      []
+    ]
+  }
+}

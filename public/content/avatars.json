@@ -1,0 +1,92 @@
+[
+  {
+    "id": "cs01",
+    "name": "江辰",
+    "gender": "男",
+    "collection": "盐橘",
+    "hair": "202132",
+    "color": "ed6639",
+    "trousers": "273645"
+  },
+  {
+    "id": "cs02",
+    "name": "林遥",
+    "gender": "女",
+    "collection": "潮汐",
+    "hair": "1f293e",
+    "color": "23a895",
+    "trousers": "292f45"
+  },
+  {
+    "id": "cs03",
+    "name": "闻川",
+    "gender": "男",
+    "collection": "风衣",
+    "hair": "4b3446",
+    "color": "63709c",
+    "trousers": "201f30"
+  },
+  {
+    "id": "cs04",
+    "name": "夏蝉",
+    "gender": "女",
+    "collection": "晴柠",
+    "hair": "7c463d",
+    "color": "f2b842",
+    "trousers": "36435b"
+  },
+  {
+    "id": "cs05",
+    "name": "周野",
+    "gender": "男",
+    "collection": "疾风",
+    "hair": "c8d2dc",
+    "color": "304d68",
+    "trousers": "202a35"
+  },
+  {
+    "id": "cs06",
+    "name": "宁秋",
+    "gender": "女",
+    "collection": "紫藤",
+    "hair": "554372",
+    "color": "9981cb",
+    "trousers": "403a57"
+  },
+  {
+    "id": "cs07",
+    "name": "沈霁",
+    "gender": "男",
+    "collection": "雾松",
+    "hair": "243e47",
+    "color": "396d55",
+    "trousers": "374550"
+  },
+  {
+    "id": "cs08",
+    "name": "乔禾",
+    "gender": "女",
+    "collection": "焰火",
+    "hair": "8d353c",
+    "color": "bd3449",
+    "trousers": "252c40"
+  },
+  {
+    "id": "cs09",
+    "name": "许时",
+    "gender": "男",
+    "collection": "岩青",
+    "hair": "53403b",
+    "color": "ded8bd",
+    "trousers": "323749"
+  },
+  {
+    "id": "cs10",
+    "name": "白露",
+    "gender": "女",
+    "collection": "初雪",
+    "hair": "c7cfdb",
+    "color": "70afd2",
+    "trousers": "354163"
+  }
+]

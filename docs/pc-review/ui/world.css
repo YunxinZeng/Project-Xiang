@@ -1,0 +1,417 @@
+.chord,
+.proposed {
+  position: absolute;
+  width: 300px;
+  left: calc(50% - 150px);
+  text-align: center;
+  top: 444px;
+  font-size: 18px;
+  color: #f2c4c7;
+}
+.proposed {
+  top: 486px;
+  font:
+    16px var(--mono),
+    var(--ui);
+  color: #ec888a;
+  letter-spacing: 2px;
+}
+.padview sup {
+  color: #ff737c;
+  font: 700 15px var(--mono);
+  vertical-align: super;
+  margin-left: 3px;
+}
+.bind.on sup {
+  color: inherit;
+}
+.bind.held sup {
+  color: #600728;
+}
+.hapticScope {
+  background: linear-gradient(155deg, #1f1422cc, #0b0a18ef);
+  border-top: 2px solid var(--r);
+  border-bottom: 1px solid var(--line);
+  padding: 18px 25px 15px;
+  margin-bottom: 25px;
+  clip-path: var(--clip);
+  font-size: 17px;
+  letter-spacing: 2px;
+}
+.vibes {
+  position: relative;
+  background:
+    linear-gradient(90deg, #fa6d8c18 1px, transparent 1px), linear-gradient(#fa6d8c18 1px, transparent 1px);
+  background-size: 5% 25%;
+  margin: 9px 0;
+}
+.vibes svg {
+  width: 100%;
+  display: block;
+}
+.vibes i {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: var(--y);
+  box-shadow: 0 0 9px var(--y);
+}
+.try {
+  margin-bottom: 25px;
+  font-size: 16px;
+}
+.world {
+  background: #060712;
+}
+.hudShade,
+.phoneVeil {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(#04041374, transparent 34%, transparent 71%, #04030de6);
+}
+.hTitle,
+.speed,
+.map,
+.phone,
+.peek,
+.movietitle,
+.hudBottom,
+.skip {
+  position: absolute;
+}
+.hTitle,
+.speed,
+.movietitle {
+  text-shadow: 0 2px 7px #000;
+}
+.hTitle {
+  top: 52px;
+  left: 65px;
+  padding: 16px 60px 18px 22px;
+  border-left: 4px solid var(--y);
+  background: linear-gradient(100deg, #080718d9, #0b0610ad 52%, transparent);
+}
+.hTitle .sub {
+  color: var(--y);
+  font-weight: bold;
+}
+.hTitle h2,
+.peek h2 {
+  font-size: 30px;
+  letter-spacing: 3px;
+  margin: 5px 0 6px;
+}
+.hTitle .mono {
+  font-size: 19px;
+  color: var(--c);
+}
+.map {
+  top: 56px;
+  right: 64px;
+  width: 275px;
+  height: 230px;
+  border: 1px solid var(--r);
+  box-shadow: inset 0 0 40px #48082b77;
+  background: #0b0b1de8;
+  clip-path: var(--clip);
+}
+.map svg {
+  width: 100%;
+  height: 100%;
+  background:
+    repeating-linear-gradient(90deg, #681e352a 0 1px, transparent 1px 28px),
+    repeating-linear-gradient(#681e352a 0 1px, transparent 1px 28px);
+}
+.map b,
+.map small {
+  position: absolute;
+  font-family: var(--mono), var(--ui);
+  background: #0c0918d9;
+}
+.map b {
+  top: 8px;
+  left: 12px;
+  color: var(--c);
+  font-size: 16px;
+  padding: 3px 7px;
+}
+.map small {
+  bottom: 4px;
+  right: 12px;
+  font-size: 12px;
+  color: #e3d5d8;
+}
+.speed {
+  bottom: 130px;
+  right: 66px;
+  color: var(--c);
+  text-align: right;
+}
+.speed em,
+.speed b,
+.speed strong {
+  font-family: Bahnschrift, Arial;
+  letter-spacing: -2px;
+}
+.speed em {
+  font-weight: 700;
+  font-size: 84px;
+  line-height: 1;
+}
+.speed strong {
+  letter-spacing: 1px;
+  font-size: 17px;
+  margin: 0 18px 0 10px;
+}
+.speed b {
+  font-size: 32px;
+  border: 2px solid var(--r);
+  color: var(--p);
+  padding: 4px 10px;
+}
+.speed .scale {
+  width: 100%;
+  height: 9px;
+  margin-top: 8px;
+  background-color: #190817;
+}
+.hudBottom {
+  bottom: 38px;
+  left: 65px;
+  right: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 9px;
+}
+.hudBottom .hints {
+  margin-right: auto;
+}
+.world .keyhelp,
+.phone button {
+  font-size: 18px;
+  color: var(--c);
+  text-shadow: 0 2px 6px black;
+}
+.statusline {
+  color: #f7d4da;
+  font-size: 16px;
+  letter-spacing: 1px;
+  margin-right: 18px;
+}
+.sceneBtn {
+  width: 85px;
+  color: #ffb1bc;
+  border-bottom: 2px solid var(--line);
+  padding: 7px;
+}
+.sceneBtn.active,
+.sceneBtn:hover {
+  border-color: var(--y);
+  color: var(--y);
+  background: #ecca1821;
+}
+.phoneVeil {
+  background: linear-gradient(90deg, #00101bce, transparent 40%), #00768717;
+  box-shadow: inset 0 0 60px #00657980;
+}
+.phoneVeil.pin {
+  backdrop-filter: blur(4px);
+  background: linear-gradient(90deg, #0e0418e6, #09071422), #0106174a;
+  box-shadow: none;
+}
+.phone,
+.peek {
+  background: linear-gradient(165deg, #271125f7, #0c0d1bfa 58%, #170c20fa);
+  border-left: 3px solid var(--r);
+  border-top: 2px solid var(--r);
+  clip-path: polygon(
+    0 0,
+    calc(100% - 25px) 0,
+    100% 25px,
+    100% calc(100% - 24px),
+    calc(100% - 24px) 100%,
+    0 100%
+  );
+  box-shadow: inset 0 0 0 1px var(--line);
+}
+.phone:before,
+.peek:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 138px;
+  border-top: 6px solid var(--r);
+  border-right: 11px solid transparent;
+}
+.phone {
+  top: 83px;
+  left: 82px;
+  width: 452px;
+  padding: 27px 32px 28px;
+}
+.phone .flex:first-child {
+  font-size: 17px;
+  color: #f8acb1;
+}
+.phone .flex:nth-child(2) {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 17px;
+}
+.phone h1 {
+  color: var(--r);
+  font-size: 43px;
+  letter-spacing: 4px;
+  margin: 11px 0 14px;
+}
+.phone .sub {
+  font-size: 18px;
+  letter-spacing: 4px;
+}
+.phone .flex:last-child {
+  border-top: 1px solid var(--line);
+  padding-top: 21px;
+  margin-top: 22px;
+}
+.grid,
+.appinfo {
+  height: 460px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7px;
+}
+.grid button {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  background: linear-gradient(#63182a26, #7e2d371a);
+  color: #f5dfe6;
+  clip-path: var(--clip);
+}
+.grid svg {
+  height: 42px;
+  width: 42px;
+  fill: none;
+  stroke: var(--c);
+  stroke-linecap: round;
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+}
+.grid button.selected,
+.grid button:hover {
+  background: var(--y);
+  color: #160811;
+  text-shadow: none;
+  font-weight: bold;
+}
+.grid button.selected svg,
+.grid button:hover svg {
+  stroke: #180611;
+}
+.appinfo {
+  line-height: 1.9;
+  padding: 20px 5px;
+}
+.appinfo h2 {
+  color: var(--c);
+  font-size: 29px;
+}
+.appinfo small {
+  color: #e194a2;
+}
+.peek {
+  top: 332px;
+  left: 65px;
+  padding: 28px 37px 25px 23px;
+  width: 370px;
+}
+.peek h2 {
+  margin-top: 14px;
+}
+.peek p {
+  color: var(--c);
+  margin: 9px 0 29px;
+}
+.quick {
+  font-size: 16px;
+  margin: -8px 0 18px;
+}
+.peek strong {
+  color: var(--y);
+  font-size: 16px;
+}
+.cross {
+  position: absolute;
+  top: calc(50% - 42px);
+  left: calc(50% - 42px);
+  width: 84px;
+  height: 84px;
+  border: 3px solid var(--c);
+  clip-path: polygon(
+    0 0,
+    20% 0,
+    20% 20%,
+    80% 20%,
+    80% 0,
+    100% 0,
+    100% 20%,
+    80% 20%,
+    80% 80%,
+    100% 80%,
+    100% 100%,
+    80% 100%,
+    80% 80%,
+    20% 80%,
+    20% 100%,
+    0 100%,
+    0 80%,
+    20% 80%,
+    20% 20%,
+    0 20%
+  );
+}
+.film video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.movietitle {
+  bottom: 90px;
+  left: 80px;
+  border-left: 5px solid var(--r);
+  padding: 10px 85px 10px 22px;
+  background: linear-gradient(90deg, #090613b8, transparent);
+  animation: filmText 5s both;
+}
+.movietitle h2 {
+  font-size: 44px;
+  margin: 4px 0 8px;
+  letter-spacing: 7px;
+}
+.skip {
+  bottom: 40px;
+  right: 66px;
+  padding: 10px 16px;
+  background: #060812a1;
+}
+@keyframes filmText {
+  0%,
+  14%,
+  100% {
+    opacity: 0;
+    transform: translateX(-15px);
+  }
+  22%,
+  85% {
+    opacity: 1;
+    transform: none;
+  }
+}

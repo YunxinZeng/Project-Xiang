@@ -1,0 +1,174 @@
+{
+  "chrome": "158.0.8127.37",
+  "errors": [],
+  "renderer": [
+    "WebGPU",
+    {
+      "profile": "桌面",
+      "css": [
+        1600,
+        900
+      ],
+      "dpr": 1,
+      "buffer": [
+        1600,
+        900
+      ],
+      "requestedScale": 1,
+      "sceneTarget": [
+        1600,
+        900
+      ],
+      "aoSamples": 8,
+      "mirrorScale": 0.5,
+      "aoTarget": [
+        800,
+        450
+      ],
+      "dynamicFactor": 1,
+      "texture": [
+        1024,
+        1024
+      ],
+      "device": "GPUDevice",
+      "adapter": "nvidia blackwell",
+      "maxDimension": 8192,
+      "source": "KTX2",
+      "format": 36492,
+      "mips": 11,
+      "anisotropy": 8,
+      "aa": "FXAA",
+      "sharp": 0
+    }
+  ],
+  "swap": true,
+  "pulses": [
+    [
+      "dual-rumble",
+      {
+        "duration": 75,
+        "startDelay": 0,
+        "strongMagnitude": 0.06142500000000001,
+        "weakMagnitude": 0.15356250000000002
+      }
+    ],
+    [
+      "dual-rumble",
+      {
+        "duration": 75,
+        "startDelay": 0,
+        "strongMagnitude": 0.044362500000000006,
+        "weakMagnitude": 0.12285000000000001
+      }
+    ],
+    [
+      "dual-rumble",
+      {
+        "duration": 75,
+        "startDelay": 0,
+        "strongMagnitude": 0.1340625,
+        "weakMagnitude": 0.2574
+      }
+    ],
+    [
+      "dual-rumble",
+      {
+        "duration": 65,
+        "startDelay": 0,
+        "strongMagnitude": 0.11529375,
+        "weakMagnitude": 0.2091375
+      }
+    ],
+    [
+      "dual-rumble",
+      {
+        "duration": 63,
+        "startDelay": 0,
+        "strongMagnitude": 0.09384374999999999,
+        "weakMagnitude": 0.16355625
+      }
+    ],
+    [
+      "dual-rumble",
+      {
+        "duration": 54,
+        "startDelay": 0,
+        "strongMagnitude": 0.06435,
+        "weakMagnitude": 0.11261249999999999
+      }
+    ],
+    [
+      "dual-rumble",
+      {
+        "duration": 144,
+        "startDelay": 0,
+        "strongMagnitude": 0.39,
+        "weakMagnitude": 0.2886
+      }
+    ],
+    [
+      "reset"
+    ]
+  ],
+  "controls": true,
+  "waitTime": 0,
+  "crossings": [
+    [
+      0,
+      0,
+      -125.9000015258789,
+      -129,
+      0,
+      0
+    ],
+    [
+      1,
+      4.93340000000001,
+      -126.42588806152344,
+      -49.74747848510742,
+      24.33026472535764,
+      0
+    ],
+    [
+      2,
+      11.316699999999997,
+      -128.4510955810547,
+      56.04966735839844,
+      5.8918101908038265,
+      0
+    ],
+    [
+      3,
+      16.33329999999994,
+      -205.05130004882812,
+      54.970550537109375,
+      24.297155791551663,
+      0
+    ],
+    [
+      4,
+      19.549899999999788,
+      -283.0496520996094,
+      47.59048843383789,
+      24.331611000472563,
+      0
+    ],
+    [
+      5,
+      23.966499999999623,
+      -390.1087646484375,
+      37.04183578491211,
+      24.278980718155342,
+      0
+    ]
+  ],
+  "result": [
+    "任务完成 · 金牌",
+    "暮色西行 · 六门挑战\n\n用时 31.566 s　·　最佳 31.566 s　新纪录！\n\n过门累计　4.933 · 11.317 · 16.333 · 19.550 · 23.966 · 31.566 s\n本次 +570 元　 ·　 余额 570 元\n\n继续探索再接一单←　返回",
+    31.566,
+    -574.6229248046875,
+    20.78842544555664,
+    0
+  ],
+  "passed": true
+}

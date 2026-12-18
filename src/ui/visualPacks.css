@@ -1,0 +1,71 @@
+.visualPrefs .packList {
+  display: grid;
+  gap: 7px;
+  overflow: auto;
+  min-height: 0;
+}
+#shell .visualPrefs .packList button,
+.visualPrefs .caps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  text-align: left;
+  min-height: 56px;
+  padding: 12px 15px;
+  border-radius: 7px;
+  background: #16314294;
+  border: 1px solid #9bcee42e;
+}
+.visualPrefs .caps small,
+.visualPrefs .packList small {
+  display: block;
+  font-size: 12px;
+  color: #aec9d7;
+  font-weight: 400;
+  margin-top: 4px;
+  white-space: normal;
+  letter-spacing: 0.02em;
+}
+.visualPrefs .caps small {
+  text-align: right;
+  max-width: 59%;
+}
+#shell .visualPrefs .packList button[aria-pressed='true'] {
+  border-color: #61ecd497;
+  background: #14514d94;
+  color: #f1fffb;
+}
+.visualPrefs .packList [aria-pressed='true'] strong {
+  color: #6effdc;
+}
+.visualPrefs .packBottom {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+#shell .visualPrefs .packBottom button {
+  width: auto;
+  min-width: 90px;
+}
+#shell .visualPrefs .packBottom button:nth-child(3) {
+  background: var(--mint);
+  color: #0a1f2c;
+}
+#shell .visualPrefs .feedback,
+#shell .visualPrefs .sub {
+  line-height: 1.6;
+  color: #c5dbea;
+  font-size: 14px;
+  white-space: normal;
+  flex-shrink: 0;
+}
+@media (max-height: 570px) {
+  .visualPrefs .packList {
+    overflow: visible;
+  }
+  .visualPrefs .caps {
+    font-size: 12px;
+  }
+}

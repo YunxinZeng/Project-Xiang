@@ -1,0 +1,181 @@
+{
+  "date": "2026-12-14T08:43:20.853Z",
+  "version": "158.0.8127.37",
+  "prod": true,
+  "images": {
+    "ultra": {
+      "width": 3440,
+      "height": 1440,
+      "mean": [
+        109.6,
+        106.4,
+        108.4
+      ],
+      "contrast": [
+        47.4,
+        43.2,
+        47.9
+      ],
+      "entropy": 7.292818656871532,
+      "sharpness": 2.0710833291076303
+    },
+    "desktop": {
+      "width": 1920,
+      "height": 1080,
+      "mean": [
+        114.3,
+        109.4,
+        112.1
+      ],
+      "contrast": [
+        46.1,
+        41.5,
+        45.9
+      ],
+      "entropy": 7.253707603318617,
+      "sharpness": 1.4319010273103452
+    },
+    "mobile-low": {
+      "width": 844,
+      "height": 390,
+      "mean": [
+        105.9,
+        102.1,
+        103.6
+      ],
+      "contrast": [
+        52,
+        43.6,
+        45.9
+      ],
+      "entropy": 7.216385278705275,
+      "sharpness": 3.5291162852447666
+    },
+    "drive-rain": {
+      "width": 3440,
+      "height": 1440,
+      "mean": [
+        116.9,
+        117.5,
+        123.3
+      ],
+      "contrast": [
+        45,
+        45.1,
+        52.5
+      ],
+      "entropy": 7.235469455821658,
+      "sharpness": 1.9544820768172897
+    }
+  },
+  "checks": {},
+  "errors": [],
+  "runs": [
+    {
+      "label": "ultra",
+      "width": 3440,
+      "height": 1440,
+      "quality": 2,
+      "displacement": 0,
+      "fps": 59.999765167259625,
+      "count": 511,
+      "ms": 16.666731898238744,
+      "p95": 16.799999999999272,
+      "p99": 16.899999999999636,
+      "cpuMedian": 4.599999997764826,
+      "gpuMedian": 2.097152,
+      "tri": 3339843,
+      "draw": 491,
+      "bytes": 316393846,
+      "backend": "WebGPU",
+      "buffer": [
+        3440,
+        1440
+      ],
+      "memoryChange": 0.04475219334948477,
+      "p95Change": 0,
+      "fpsChange": -0.000011741637018891637
+    },
+    {
+      "label": "desktop",
+      "width": 1920,
+      "height": 1080,
+      "quality": 1,
+      "displacement": 0,
+      "fps": 60.00046967099548,
+      "count": 511,
+      "ms": 16.6665362035225,
+      "p95": 16.799999999999272,
+      "p99": 17,
+      "cpuMedian": 3.600000001490116,
+      "gpuMedian": 0.851968,
+      "tri": 1919009,
+      "draw": 376,
+      "bytes": 165668060,
+      "backend": "WebGPU",
+      "buffer": [
+        1632,
+        918
+      ],
+      "memoryChange": 0.08909560480056777,
+      "p95Change": 0,
+      "fpsChange": 0.000011741774886830925
+    },
+    {
+      "label": "mobile-low",
+      "width": 844,
+      "height": 390,
+      "quality": 0,
+      "displacement": 0,
+      "fps": 60.00046967099548,
+      "count": 511,
+      "ms": 16.6665362035225,
+      "p95": 16.799999999999272,
+      "p99": 16.80000000000291,
+      "cpuMedian": 2,
+      "gpuMedian": 0.131072,
+      "tri": 419618,
+      "draw": 115,
+      "bytes": 137817551,
+      "backend": "WebGPU",
+      "buffer": [
+        590,
+        273
+      ],
+      "memoryChange": 0.10038810169171986,
+      "p95Change": -2.1649348980190553e-13,
+      "fpsChange": 0
+    },
+    {
+      "label": "drive-rain",
+      "width": 3440,
+      "height": 1440,
+      "quality": 2,
+      "displacement": 104.93299519311236,
+      "fps": 60.00046967099543,
+      "count": 511,
+      "ms": 16.666536203522515,
+      "p95": 16.799999999995634,
+      "p99": 16.80000000000291,
+      "cpuMedian": 5.5,
+      "gpuMedian": 2.0971519999999995,
+      "tri": 3385321,
+      "draw": 519,
+      "bytes": 319096694,
+      "backend": "WebGPU",
+      "buffer": [
+        3440,
+        1440
+      ],
+      "memoryChange": 0.042872542206078945,
+      "p95Change": -4.3309800190627357e-13,
+      "fpsChange": -7.771561172376096e-16
+    }
+  ],
+  "toFrame12": 2380.2999999970198,
+  "adapter": [
+    "nvidia",
+    "blackwell",
+    ""
+  ]
+}

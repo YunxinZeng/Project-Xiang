@@ -1,0 +1,22 @@
+[
+  {
+    "backend": "WebGPU",
+    "source": "KTX2",
+    "format": 36492,
+    "mips": 11,
+    "anisotropy": 8,
+    "aa": "FXAA",
+    "sharp": 0.2,
+    "errors": []
+  },
+  {
+    "backend": "WebGL2",
+    "source": "KTX2",
+    "format": 36492,
+    "mips": 11,
+    "anisotropy": 8,
+    "aa": "FXAA",
+    "sharp": 0.2,
+    "errors": []
+  }
+]

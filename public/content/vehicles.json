@@ -1,0 +1,188 @@
+[
+  {
+    "id": "x1",
+    "name": "湘江 GT",
+    "paint": "#f06a23",
+    "taxi": false,
+    "accel": 8.6,
+    "top": 39
+  },
+  {
+    "id": "x2",
+    "name": "星城巡游车",
+    "paint": "#069982",
+    "taxi": true,
+    "accel": 6.3,
+    "top": 30
+  },
+  {
+    "id": "x3",
+    "name": "湘江旅行版",
+    "paint": "#396ca3",
+    "taxi": false,
+    "accel": 7.4,
+    "top": 35,
+    "estate": true,
+    "requires": "parking"
+  },
+  {
+    "name": "潇湘 S",
+    "id": "sport0",
+    "paint": "#e63946",
+    "taxi": false,
+    "accel": 9,
+    "top": 41,
+    "profile": {
+      "w": 1.03,
+      "h": 0.91,
+      "l": 0.99,
+      "wing": 0,
+      "kit": 0,
+      "accent": "#222632"
+    }
+  },
+  {
+    "name": "浮光 RS",
+    "id": "sport1",
+    "paint": "#71d8d5",
+    "taxi": false,
+    "accel": 9.8,
+    "top": 42,
+    "profile": {
+      "w": 1,
+      "h": 0.95,
+      "l": 1,
+      "wing": 0.27,
+      "kit": 1,
+      "accent": "#191f27"
+    }
+  },
+  {
+    "name": "霜刃 R",
+    "id": "sport2",
+    "paint": "#e5ebf1",
+    "taxi": false,
+    "accel": 10,
+    "top": 43,
+    "profile": {
+      "w": 1.03,
+      "h": 0.91,
+      "l": 1.03,
+      "wing": 0.38,
+      "kit": 2,
+      "accent": "#ff6239"
+    }
+  },
+  {
+    "name": "霓鲸 GT",
+    "id": "sport3",
+    "paint": "#2d51cf",
+    "taxi": false,
+    "accel": 8.9,
+    "top": 42,
+    "profile": {
+      "w": 1,
+      "h": 1,
+      "l": 1.04,
+      "wing": 0.09,
+      "kit": 3,
+      "accent": "#e2f6ff"
+    }
+  },
+  {
+    "name": "竹影 X",
+    "id": "sport4",
+    "paint": "#1b6650",
+    "taxi": false,
+    "accel": 9.2,
+    "top": 43,
+    "profile": {
+      "w": 0.98,
+      "h": 0.95,
+      "l": 0.97,
+      "wing": 0.21,
+      "kit": 4,
+      "accent": "#d9b46f"
+    }
+  },
+  {
+    "name": "赤曜 GT",
+    "id": "sport5",
+    "paint": "#963d31",
+    "taxi": false,
+    "accel": 9.6,
+    "top": 44,
+    "profile": {
+      "w": 1.04,
+      "h": 0.98,
+      "l": 1.05,
+      "wing": 0.16,
+      "kit": 5,
+      "accent": "#262833"
+    }
+  },
+  {
+    "name": "暮紫 GTR",
+    "id": "sport6",
+    "paint": "#6537ac",
+    "taxi": false,
+    "accel": 10.1,
+    "top": 45,
+    "profile": {
+      "w": 1.035,
+      "h": 0.9,
+      "l": 1,
+      "wing": 0.35,
+      "kit": 6,
+      "accent": "#81ecce"
+    }
+  },
+  {
+    "name": "夜航 02",
+    "id": "sport7",
+    "paint": "#242837",
+    "taxi": false,
+    "accel": 10.2,
+    "top": 45,
+    "profile": {
+      "w": 1.05,
+      "h": 0.94,
+      "l": 1.03,
+      "wing": 0.22,
+      "kit": 7,
+      "accent": "#e7cd39"
+    }
+  },
+  {
+    "name": "流金 C",
+    "id": "sport8",
+    "paint": "#ffc845",
+    "taxi": false,
+    "accel": 9.4,
+    "top": 42,
+    "profile": {
+      "w": 0.99,
+      "h": 0.94,
+      "l": 0.96,
+      "wing": 0,
+      "kit": 8,
+      "accent": "#101522"
+    }
+  },
+  {
+    "name": "逐电 V",
+    "id": "sport9",
+    "paint": "#d9ff64",
+    "taxi": false,
+    "accel": 10.4,
+    "top": 46,
+    "profile": {
+      "w": 1.04,
+      "h": 0.92,
+      "l": 0.98,
+      "wing": 0.31,
+      "kit": 9,
+      "accent": "#2b3050"
+    }
+  }
+]

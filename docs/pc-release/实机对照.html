@@ -1,0 +1,67 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数字长沙 · PC 实机对照</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090b14;color:#f4f2f6;font:16px/1.5 'Microsoft Yahei',sans-serif}
+main{margin:2.2vh auto 3vh;width:min(94vw,1320px,148vh)}
+header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid #bb4053;padding-bottom:10px}
+h1{margin:0;font-weight:900;color:#ff6175;font-size:clamp(24px,2vw,34px)} h1 small{font:600 14px Consolas;color:#65f0ef;letter-spacing:1px;margin-left:1em}
+nav{margin:12px 0;justify-content:flex-start;gap:5px}
+button,a{padding:8px 15px;font:inherit;color:#59e7df;text-decoration:none;background:#0a232d;border:none;cursor:pointer;clip-path:polygon(0 0,93% 0,100% 9px,100% 100%,0 100%)}
+button[aria-pressed=true],button:hover,a:hover{color:#190920;background:#fff155}
+figure{position:relative;margin:0;aspect-ratio:16/9;--slice:50%;background:#0f1121;overflow:hidden}
+img{position:absolute;inset:0;height:100%;width:100%;object-fit:contain}
+#old{clip-path:inset(0 calc(100% - var(--slice)) 0 0)}
+#cut{position:absolute;top:0;bottom:0;left:var(--slice);border-left:2px solid #fff647;filter:drop-shadow(0 0 2px #000)}
+#cut:after{content:'◀ ▶';position:absolute;top:50%;left:-22px;background:#fff647;color:#190f1b;font-size:13px;font-weight:900;padding:6px}
+input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
+figure:focus-within{outline:2px solid #fff647}
+b{position:absolute;top:2%;left:2%;background:#100c1acc;padding:4px 10px;font-size:14px}b+ b{left:auto;right:2%;color:#5de9db}
+.single :is(#old,#cut,b,input){display:none}
+p{margin:10px 0 0;color:#cecddd}
+footer{font-size:13px;color:#9197b0;margin-top:10px}footer a{padding:0;background:none;clip-path:none}
+#kit{margin:10px 0 0}#kit button{padding:4px 11px;font-size:14px}
+</style>
+<main><header><h1>数字长沙　实机对照<small>PC　/　PROJECT XIANG</small></h1><a href="../../src/ui/arrival.mp4">▶　片头　00:08</a></header>
+<nav id="views" aria-label="对照机位"></nav>
+<figure><img id="next" alt="本轮实机"><img id="old" alt="修改前"><b>原版　21993d8</b><b>PC 开发版</b><div id="cut"></div><input type="range" min="0" max="100" value="50" aria-label="原版所占画面比例"></figure>
+<p></p><nav id="kit" aria-label="游戏界面"></nav>
+<footer><span>拖动分界线或按方向键　／　1600 × 900　WebGPU　同镜位、时刻与湿度</span><a href="调研与验收.md">调研与问题清单 ↗</a><span>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></span></footer></main>
+<script>
+const views=[
+['ifs','国金中心','路口低机位。看深灰转角、白墙横缝、两面连续的湘江落日屏和粉色过街带。商业画面为项目原创。'],
+['hx','黄兴路铜像','入口上方 23 米的固定检查机位。看铜像后的菱格雨棚、右侧八角挑檐和竖招。店名与展陈为场景示意。'],
+['hxStreet','街面人流','街面 1.65 米机位。近景骨骼人物和服装变化更清楚。环境角色仍偏卡通，尚缺等候、结伴与排队动作。'],
+['hxPlaza','黄兴广场站','站口原来藏在系统估高的建筑里。1 号口现在使用独立外壳，入口高度为估算值，站内未开放。'],
+['tree','行道树','对比主枝分叉、外轮廓与透光空隙。近景仍有叶片簇交叉，树种有待实地核验。'],
+['people','沿街行人','比较沿街近景造型和可视细节。两次模拟各自推进，人车位置会变化。']]
+const ui=[
+['menu','主菜单','可进入游戏、选择任务或重播片头。下方可直接前往共享车、钟楼与黄兴铜像。'],
+['pad','驾驶','轻点 LB 打开星笺，按住速览。车辆停稳后长按 B 退出，X 控制车灯或执行当前任务。'],
+['walk','步行','A 跳跃，B 蹲伏，X 上车、扫码或交互，按住 L3 奔跑。'],
+['bike','骑行','A 只做手刹。停稳后按住 B 还车，步行回到车旁按 X 再次扫码。'],
+['rumble','震动','L3 进入震动设置，X 试震，Menu 应用。波形是请求值，需连接支持震动的实际手柄确认手感。'],
+['camera','镜头','停车保留环视角度，车速达到 12 km/h 后默认再等 2.5 秒。可选手动回正。'],
+['drive','驾驶界面','车速、导航和按键提示分区展示。'],
+['phone','星笺','轻点 LB 或 Tab 固定打开。'],
+['scan','速览','按住 LB 不松开。RB 切页，X 看详情，R3 标记最近地标。'],
+['wheel','工具轮盘','长按 Y，左摇杆指向工具，A 确认。B 回到街上。'],
+['gate','起点','城市任务里选择暮色西行。车轮起步开始计时，按提示穿过六道方向门。'],
+['dusk','完赛','关闭交通和人群的复现试跑。按摇杆与扳机输入行驶，结算列出各门累计用时。']]
+const $=q=>document.querySelector(q),figure=$('figure'),range=$('input')
+function change(){figure.style.setProperty('--slice',range.value+'%')}
+range.oninput=change
+for(const [items,grid] of [[views,'#views'],[ui,'#kit']])for(const [name,title,note] of items){
+ const b=document.createElement('button')
+ b.textContent=title;b.onclick=()=>{
+ document.querySelectorAll('button').forEach(q=>q.setAttribute('aria-pressed',q===b))
+ const cmp=items===views
+ figure.classList.toggle('single',!cmp)
+ if(cmp){$('#old').src='before/'+name+'.jpg';range.value=50;change()}
+ $('#next').src=(cmp?'after/':'ui/')+name+'.jpg';$('p').textContent=note
+ }
+ $(grid).append(b)
+}
+$('button').click()
+</script></html>

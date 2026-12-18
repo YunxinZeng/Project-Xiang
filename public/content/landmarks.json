@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "features": [
+    {
+      "id": "ifs.t1",
+      "osm": 527545453,
+      "height": 452,
+      "source": "https://www.wongtung.com/cn/projects/changsha-international-finance-square-2/",
+      "confidence": "高度已核对，轮廓 OSM，幕墙和顶部退台估算"
+    },
+    {
+      "id": "ifs.t2",
+      "osm": 527545451,
+      "height": 315,
+      "source": "https://www.wongtung.com/cn/projects/changsha-international-finance-square-2/",
+      "confidence": "高度已核对，顶部与窗格估算"
+    },
+    {
+      "id": "ifs.garden",
+      "osm": 527545435,
+      "source": "https://www.wharfholdings.com/en/sustainability/our-community",
+      "confidence": "L7 用途核对。屋面标高取自 OSM，电梯、步道和绿化布置为游戏设计",
+      "art": {
+        "requested": "KAWS SEEING/WATCHING",
+        "rights": "reference",
+        "file": null,
+        "height": 8,
+        "yaw": -1.570796,
+        "source": "https://appimg.modaily.cn/app/szb/pc/content/202003/20/content_34335.html",
+        "note": "西向为暂估参考轴。无模型时不实例化、不添加碰撞体。"
+      }
+    },
+    {
+      "id": "zhongshan.clock",
+      "osm": 640440238,
+      "source": "https://www.icswb.com/h/100848/20241108/898686.html",
+      "confidence": "主体五层、四面钟、高约16米，南侧正面和两翼相对尺寸估算。沿用实测路网，不补造闭合环线",
+      "heightSource": "https://www.fx361.com/page/2022/0609/10391487.shtml"
+    },
+    {
+      "id": "huangxing.monument",
+      "source": "https://zjt.hunan.gov.cn/zjt/gzdt/dfdt/zjfc1/202110/t20211027_33961988.html",
+      "confidence": "西装、右臂搭大衣、像高5.7米、座高2.8米。北向和细节据单视角估算，非扫描。",
+      "heightSource": "https://news.sina.com.cn/s/2004-10-24/07194017134s.shtml"
+    },
+    {
+      "id": "wuyi.park",
+      "source": "OSM",
+      "confidence": "公园边界，未确认独立亭体或转盘，不添加",
+      "accessSource": "https://news.cjn.cn/zjzycsqpd/jtys/202505/t5136437.htm"
+    },
+    {
+      "id": "huangxing.promenade",
+      "road": 15988592,
+      "source": "https://epaper.voc.com.cn/sxdsb/images/2022-01/22/A4/20220122A4_pdf.pdf#page=1",
+      "confidence": "沿用已有人工轴线，参考街宽区间取铺装宽 24 米。铺装图案、盲道和排水带为美术推定，原路网通行参数不变。"
+    },
+    {
+      "id": "wuyi.exit2",
+      "facility": 12985710259,
+      "source": "https://m.voc.com.cn/xhn/news/202504/29312282.html",
+      "confidence": "改造后朝西北、风亭合建。按旧地图点向西偏移 6.8 米放置，位置、角度与外形需要测绘复核。仅表现地面入口。"
+    }
+  ]
+}

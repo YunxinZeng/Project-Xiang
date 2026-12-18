@@ -1,0 +1,34 @@
+{
+  "errors": [],
+  "kind": "contact",
+  "hit": {
+    "state": {
+      "x": -126.1127700805664,
+      "z": -120.09619903564453,
+      "yaw": 3.1654749339028303,
+      "speed": 11.217385328415965,
+      "turn": 0,
+      "hits": 1,
+      "walk": false,
+      "y": 0.8199999928474426,
+      "impact": 11.666040732607684,
+      "damage": 5.992945254216764,
+      "pedHits": 1,
+      "model": 0,
+      "accel": 8.6,
+      "top": 39
+    },
+    "counts": {
+      "people": 54,
+      "cars": 26,
+      "yielding": 1,
+      "stagger": 0
+    },
+    "live": true,
+    "audio": 0.06912342862201613
+  },
+  "recovery": {
+    "mode": "walk",
+    "errors": []
+  }
+}

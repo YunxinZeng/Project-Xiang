@@ -1,0 +1,318 @@
+#phone {
+  display: none;
+}
+body[data-page='phone'] #phone {
+  display: flex;
+  position: fixed;
+  inset: 0;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: max(env(safe-area-inset-right), 6%);
+  z-index: 8;
+  background: linear-gradient(90deg, transparent 30%, #031316a8);
+  font:
+    15px 'Segoe UI',
+    'Microsoft YaHei',
+    sans-serif;
+  color: #f4ffff;
+}
+body[data-page='phone'] #message {
+  z-index: 15;
+  position: fixed;
+  top: 20%;
+  bottom: auto;
+  left: 30%;
+  max-width: 45vw;
+  white-space: normal;
+}
+body[data-page='phone'] #ui {
+  z-index: 10;
+}
+#phone .device {
+  display: flex;
+  flex-direction: column;
+  width: min(322px, 93vw);
+  height: min(94dvh, 626px);
+  overflow: hidden;
+  padding: 18px 14px 10px;
+  border: 6px solid #111b1e;
+  outline: 2px solid #65787a;
+  border-radius: 40px;
+  box-shadow:
+    0 30px 80px #0007,
+    inset 0 0 0 1px #fff3;
+  background:
+    radial-gradient(130% 45% at -10% 28%, #118e9380, transparent),
+    radial-gradient(125% 55% at 110% 75%, #5a5fb877, transparent),
+    linear-gradient(160deg, #20364c, #122739 55%, #101e2e);
+  animation: rise 0.25s ease-out;
+}
+@keyframes rise {
+  from {
+    transform: translateY(8vh);
+    opacity: 0;
+  }
+}
+#phone .signal,
+#phone footer,
+#phone .pair {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  align-items: center;
+}
+#phone .signal {
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 1.7px;
+  padding: 0 10px 9px;
+}
+#phone .signal b {
+  font-size: 8px;
+  color: var(--mint);
+}
+.phoneBody {
+  flex: 1;
+  overflow: auto;
+  touch-action: pan-y;
+  scrollbar-width: thin;
+  padding: 4px;
+}
+#phone :is(button, p, label) {
+  padding: 11px 12px;
+  min-height: 42px;
+  font-size: 14px;
+  line-height: 1.45;
+  text-align: left;
+  border: 1px solid #a1f7f222;
+  background: #ffffff0d;
+  border-radius: 17px;
+  display: block;
+  width: 100%;
+  margin: 6px auto;
+  backdrop-filter: none;
+}
+#phone p {
+  background: #04152870;
+}
+#phone .pair button:last-child {
+  width: 46px;
+  text-align: center;
+  color: var(--mint);
+}
+#phone button:hover,
+#phone button:active {
+  background: #e6ffff35;
+}
+#phone .time {
+  font-size: 62px;
+  font-weight: 200;
+  letter-spacing: -3px;
+  line-height: 1.16;
+  text-align: center;
+  margin-top: 10px;
+}
+#phone small,
+#phone strong {
+  display: block;
+  text-align: center;
+  color: var(--mint);
+  padding: 9px 0 15px;
+}
+#phone .apps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 16px;
+}
+#phone .apps button {
+  background: none;
+  text-align: center;
+  border: none;
+  font-size: 13px;
+  margin: 0;
+  padding: 5px;
+}
+#phone svg {
+  width: 51px;
+  height: 51px;
+  padding: 12px;
+  stroke: #f8ffff;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.65;
+  fill: none;
+  margin: 0 auto 7px;
+  background: linear-gradient(
+    142deg,
+    hsl(calc(155 + var(--i) * 38) 47% 55%),
+    hsl(calc(185 + var(--i) * 38) 58% 39%)
+  );
+  border-radius: 16px;
+  box-shadow:
+    inset 0 1px 1px #fff7,
+    0 5px 10px #0002;
+}
+#phone footer button {
+  text-align: center;
+  background: #07141d77;
+  border-radius: 26px;
+}
+#phone input {
+  width: 100%;
+  accent-color: var(--mint);
+}
+#phone h3 {
+  font-size: 23px;
+  margin: 8px 0 16px;
+}
+#phone #gallery a {
+  color: white;
+  display: block;
+  margin-bottom: 14px;
+  font-size: 12px;
+  text-decoration: none;
+}
+#gallery img {
+  width: 100%;
+  border-radius: 14px;
+  display: block;
+  margin-bottom: 4px;
+}
+body[data-page='phone'] #phone.shoot {
+  padding: 0;
+  background: none;
+  touch-action: none;
+  justify-content: center;
+  align-items: flex-end;
+}
+.viewfinder {
+  display: flex;
+  align-items: center;
+  margin-bottom: max(6vh, env(safe-area-inset-bottom));
+  gap: clamp(2px, 2vw, 18px);
+  max-width: 98vw;
+  background: #14213199;
+  border-radius: 50px;
+  padding: 2px 15px;
+}
+#phone .viewfinder button {
+  width: 66px;
+  border: none;
+  text-align: center;
+}
+#phone [data-app='snap'] {
+  height: 66px;
+  background: white;
+  color: #0b2121;
+  border-radius: 50%;
+  border: 4px double #405969;
+}
+@media (min-height: 511px) and (max-height: 630px) {
+  #phone .time {
+    font-size: 36px;
+    margin: 0;
+  }
+  #phone .apps {
+    gap: 2px;
+    margin-top: 4px;
+  }
+  #phone .apps button {
+    padding: 2px 0;
+  }
+  #phone svg {
+    height: 42px;
+    width: 42px;
+    padding: 9px;
+  }
+}
+@media (max-height: 510px) {
+  body[data-page='phone'] #phone {
+    justify-content: center;
+    padding: 0;
+  }
+  #phone .device {
+    width: min(80vw, 588px);
+    height: min(94dvh, 392px);
+    padding: 8px 15px;
+    border-radius: 24px;
+  }
+  #phone .time {
+    display: none;
+  }
+  #phone .apps {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    margin: 0;
+    gap: 1px;
+  }
+  #phone .apps button {
+    font-size: 12px;
+    padding: 4px 0;
+    line-height: 1.25;
+  }
+  #phone svg {
+    margin-bottom: 4px;
+    width: 39px;
+    height: 39px;
+    padding: 8px;
+  }
+  #phone small {
+    padding: 0;
+    font-size: 12px;
+  }
+  #phone footer button {
+    margin: 0;
+  }
+  #phone .signal {
+    padding: 1px 8px;
+  }
+  @media (max-height: 360px) {
+    #phone .device {
+      height: 97dvh;
+      padding: 5px 10px;
+    }
+    #phone .phoneBody > small {
+      display: none;
+    }
+    #phone .apps svg {
+      width: 34px;
+      height: 34px;
+      margin-bottom: 2px;
+    }
+    #phone .phoneBody > [data-app='chat'] {
+      margin: 2px auto;
+      padding: 6px 10px;
+      min-height: 36px;
+    }
+    #phone footer button {
+      padding: 7px 12px;
+    }
+  }
+  @media (max-width: 580px) {
+    #phone .device {
+      width: min(96vw, 488px);
+    }
+    #phone .apps button {
+      font-size: 11px;
+    }
+  }
+  body[data-page='phone'] #message:not(:empty) {
+    left: 50%;
+    top: 3%;
+    font-size: 12px;
+    padding: 5px 12px;
+    max-width: 72vw;
+  }
+}
+.actor-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 10px;
+}
+.actor-card img {
+  border-radius: 50%;
+}
+.user-portrait .actor-card img {
+  content: var(--user-portrait);
+}

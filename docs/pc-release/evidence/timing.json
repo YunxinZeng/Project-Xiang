@@ -1,0 +1,160 @@
+{
+  "version": "158.0.8127.37",
+  "test": "timing",
+  "errors": [],
+  "data": {
+    "config": [
+      "WebGPU",
+      {
+        "profile": "桌面",
+        "css": [
+          1600,
+          900
+        ],
+        "dpr": 1,
+        "buffer": [
+          1600,
+          900
+        ],
+        "requestedScale": 1,
+        "sceneTarget": [
+          1600,
+          900
+        ],
+        "aoSamples": 8,
+        "mirrorScale": 0.5,
+        "aoTarget": [
+          800,
+          450
+        ],
+        "dynamicFactor": 1,
+        "texture": [
+          1024,
+          1024
+        ],
+        "device": "GPUDevice",
+        "adapter": "nvidia blackwell",
+        "maxDimension": 8192,
+        "source": "KTX2",
+        "format": 36492,
+        "mips": 11,
+        "anisotropy": 8,
+        "aa": "FXAA",
+        "sharp": 0
+      },
+      {
+        "hour": 17.52,
+        "cycle": 0,
+        "rain": 0,
+        "wet": 0.74,
+        "cloud": 0.49,
+        "haze": 0.76,
+        "exposure": 0.94,
+        "light": 1,
+        "night": 1,
+        "bloom": 0.21,
+        "ao": 0.69,
+        "reflection": 0.78,
+        "shadow": 1,
+        "fov": 60,
+        "detail": 38,
+        "pixelMode": 3,
+        "aa": 1,
+        "filtering": 8,
+        "sharp": 0,
+        "scale": 1,
+        "distance": 465,
+        "traffic": 26,
+        "crowd": 54,
+        "quality": 2
+      },
+      19
+    ],
+    "hitch": {
+      "elapsed": 2.3040999999940395,
+      "frames": [
+        [
+          16.7,
+          0.017
+        ],
+        [
+          199.9,
+          0.217
+        ],
+        [
+          200,
+          0.417
+        ],
+        [
+          216.7,
+          0.633
+        ],
+        [
+          200,
+          0.833
+        ],
+        [
+          216.6,
+          1.05
+        ],
+        [
+          200.1,
+          1.25
+        ],
+        [
+          216.6,
+          1.467
+        ],
+        [
+          200,
+          1.667
+        ],
+        [
+          216.7,
+          1.883
+        ],
+        [
+          199.9,
+          2.083
+        ],
+        [
+          216.7,
+          2.3
+        ]
+      ]
+    },
+    "end": [
+      {
+        "page": "play",
+        "mode": "驾驶",
+        "x": -126.07330322265625,
+        "z": -121.7735595703125,
+        "speed": 2.236218245453658,
+        "view": 3.165592653589793,
+        "car": 1,
+        "device": "keyboard",
+        "gas": 0,
+        "scan": false,
+        "quest": "通过起点　1 / 3　26 s",
+        "toast": "",
+        "active": {
+          "id": "sprint",
+          "i": 0,
+          "time": 2.7333000000000003,
+          "last": [
+            -126.07330322265625,
+            -121.7735595703125
+          ],
+          "splits": []
+        },
+        "goal": [
+          -126,
+          -104
+        ],
+        "coins": 0,
+        "heading": 3.1655926543154598
+      },
+      []
+    ]
+  }
+}

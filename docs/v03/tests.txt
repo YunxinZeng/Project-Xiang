@@ -1,0 +1,38 @@
+> project-xiang@0.3.0 test
+> node --test tests/*.test.mjs
+
+✔ deadline, parked pickup, no double payout or duplicate stamp (1.6805ms)
+✔ district identity, geometry, model safety and edit replacement (1.6884ms)
+✔ physical contact 3/0/false/60 (157.0906ms)
+✔ physical contact 32/0.52/true/60 (23.0896ms)
+✔ physical contact 32/0.52/true/15 (21.2931ms)
+✔ physical contact 32/0.52/true/20 (17.3951ms)
+✔ physical contact 27/-0.3/false/8 (22.5837ms)
+✔ dense pedestrian and vehicle contact, braking and recovery (59.5664ms)
+✔ camera sweep and repeated tile obstacle lifecycle (8.6505ms)
+✔ bounded catch-up, turning, handbrake and long-run stability (286.0383ms)
+✔ controller walks over a low step and ramp, stops before tall barrier (14.6838ms)
+✔ same Rapier integration at low-end frame cadences, including frame spikes (37.9903ms)
+✔ OSM landmarks, orientation and heights (0.8802ms)
+✔ longitude and latitude scaling is in metres, east positive and north negative (0.1926ms)
+✔ directed routing respects one-way streets and pedestrian shortcuts (0.549ms)
+✔ six destinations connected in both modes from spawn (69.7159ms)
+✔ Rapier CCD and switchable capsule stop at IFS west facade (239.4594ms)
+✔ closed-loop route following takes Huangxing turn without wall penetration (1418.4849ms)
+✔ medal thresholds scale sprint reward and personal best only improves (0.6243ms)
+✔ combo bonus stacks per consecutive win, caps, and resets on timeout or cancel (0.1709ms)
+✔ endless orders spawn near the player, stay routable and pay by distance (218.1646ms)
+✔ endless job survives save round trip through progress.active.job (8.783ms)
+✔ new liberation sprint route is fully routable leg by leg (24.3757ms)
+✔ photo commission, wallet, old-save fallback and one-time rewards (2.401ms)
+✔ L7 floor and rail retain a walking character through a jump (164.687ms)
+✔ quarter springs respond independently to road height and load transfer (1.5573ms)
+✔ crouched collider cannot stand into a ceiling (7.8646ms)
+ℹ tests 27
+ℹ suites 0
+ℹ pass 27
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1864.0414

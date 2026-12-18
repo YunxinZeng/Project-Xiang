@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"
+    />
+    <link rel="icon" href="data:," />
+    <title>Project Xiang · 数字长沙</title>
+    <style>
+      body {
+        margin: 0;
+        background: #0f1924;
+        color: white;
+      }
+      #loading {
+        position: fixed;
+        top: 44%;
+        text-align: center;
+        width: 100%;
+        font: 16px system-ui;
+        letter-spacing: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="loading">湘　 /　PROJECT XIANG　 ·　 正在载入长沙街区</div>
+    <script>
+      window.xiangErrors = []
+      function record(e) {
+        const message = String(e?.stack || e)
+        window.xiangErrors.push(new Date().toISOString() + ' ' + message)
+        if (window.xiangErrors.length > 200) window.xiangErrors.shift()
+        const label = document.getElementById('loading')
+        if (label) label.textContent = '启动失败 · ' + message.slice(0, 140)
+      }
+      addEventListener('error', (e) => record(e.error || e.message))
+      addEventListener('unhandledrejection', (e) => record(e.reason))
+    </script>
+    <script type="module" src="./src/core/main.ts"></script>
+  </body>
+</html>
